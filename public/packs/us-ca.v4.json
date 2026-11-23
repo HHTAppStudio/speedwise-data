@@ -1,7 +1,7 @@
 {
   "region": "US-CA",
-  "version": 3,
-  "generatedAt": "2026-11-16T11:23:26Z",
+  "version": 4,
+  "generatedAt": "2026-11-23T12:48:34Z",
   "unit": "mph",
   "cameras": [
     {
@@ -303,7 +303,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -319,7 +319,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -335,7 +335,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -351,7 +351,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -367,7 +367,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -383,7 +383,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -399,7 +399,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -415,7 +415,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -431,7 +431,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -447,7 +447,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -463,7 +463,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -479,7 +479,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -495,7 +495,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -511,7 +511,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -527,7 +527,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -543,7 +543,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -559,7 +559,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -575,7 +575,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -591,7 +591,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -607,7 +607,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -623,7 +623,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -639,7 +639,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -655,7 +655,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -671,7 +671,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -687,7 +687,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -703,7 +703,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -719,7 +719,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -735,7 +735,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -751,7 +751,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -767,7 +767,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -783,7 +783,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -799,7 +799,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -815,7 +815,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -831,7 +831,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -847,7 +847,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -863,7 +863,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -879,7 +879,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -895,7 +895,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -911,7 +911,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -927,7 +927,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -943,7 +943,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -959,7 +959,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -975,7 +975,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -991,7 +991,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1007,7 +1007,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1023,7 +1023,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1039,7 +1039,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1055,7 +1055,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1071,7 +1071,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1087,7 +1087,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1103,7 +1103,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1119,7 +1119,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1135,7 +1135,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1151,7 +1151,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1167,7 +1167,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -1183,7 +1183,7 @@
       "source": "openData",
       "sourceId": "sf-speed",
       "confidence": 80,
-      "lastConfirmedAt": "2026-08-25T00:00:00Z",
+      "lastConfirmedAt": "2026-11-20T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true

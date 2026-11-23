@@ -416,6 +416,12 @@
   "lon": -73.866804,
   "node": "0052536"
  },
+ "BRONX|BRONXDALE AVE|RHINELANDER AVE": {
+  "borough": "BRONX",
+  "lat": 40.848604,
+  "lon": -73.861192,
+  "node": "0052637"
+ },
  "BRONX|BRONXDALE AVE|VAN NEST AVE": {
   "borough": "BRONX",
   "lat": 40.845288,
@@ -779,11 +785,23 @@
   "lon": -73.917496,
   "node": "0043048"
  },
+ "BRONX|E 144TH ST|GRAND CONCOURSE": {
+  "borough": "BRONX",
+  "lat": 40.816535,
+  "lon": -73.928218,
+  "node": "0042850"
+ },
  "BRONX|E 149TH ST|COURTLANDT AVE": {
   "borough": "BRONX",
   "lat": 40.816554,
   "lon": -73.919544,
   "node": "0042996"
+ },
+ "BRONX|E 149TH ST|ST ANNS AVE": {
+  "borough": "BRONX",
+  "lat": 40.814269,
+  "lon": -73.912953,
+  "node": "0043161"
  },
  "BRONX|E 153RD ST|COURTLANDT AVE": {
   "borough": "BRONX",
@@ -865,6 +883,15 @@
   "lat": 40.850308,
   "lon": -73.886433,
   "node": "0048249"
+ },
+ "BRONX|E 184TH ST|WEBS TER AVE": {
+  "error": "'WEBS TER AVE' NOT RECOGNIZED. THERE ARE 006 SIMILAR NAMES."
+ },
+ "BRONX|E 184TH ST|WEBSTER AVE": {
+  "borough": "BRONX",
+  "lat": 40.856745,
+  "lon": -73.895264,
+  "node": "0048803"
  },
  "BRONX|E 222ND ST|BARNES AVE": {
   "borough": "BRONX",
@@ -986,6 +1013,12 @@
   "lon": -73.880793,
   "node": "0049100"
  },
+ "BRONX|E FORDHAM RD|WEBSTER AVE": {
+  "borough": "BRONX",
+  "lat": 40.861701,
+  "lon": -73.891381,
+  "node": "0048899"
+ },
  "BRONX|E GUN HILL RD|BARNES AVE": {
   "borough": "BRONX",
   "lat": 40.876011,
@@ -1028,17 +1061,29 @@
   "lon": -73.894195,
   "node": "0048829"
  },
+ "BRONX|E MOSHOLU PKWY S|E 205TH ST": {
+  "borough": "BRONX",
+  "lat": 40.875384,
+  "lon": -73.883436,
+  "node": "0049084"
+ },
  "BRONX|E TREMONT AVE|ANTHONY AVE": {
   "borough": "BRONX",
   "lat": 40.848693,
   "lon": -73.903279,
   "node": "0047889"
  },
+ "BRONX|E TREMONT AVE|B RONXDALE AVE": {
+  "error": "'B RONXDALE AVE' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
+ },
  "BRONX|E TREMONT AVE|BLONDELL AVE": {
   "borough": "BRONX",
   "lat": 40.840602,
   "lon": -73.841241,
   "node": "0053191"
+ },
+ "BRONX|E TREMONT AVE|BRONXDALE AVE": {
+  "error": "STREETS INTERSECT TWICE- FT BETWEEN INTERSECTIONS. COMPASS DIRECTION REQ'D"
  },
  "BRONX|E TREMONT AVE|C ROSS BRONX EXPWY": {
   "error": "'C ROSS BRONX EXPWY' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
@@ -1099,6 +1144,12 @@
   "lat": 40.840593,
   "lon": -73.866362,
   "node": "0052497"
+ },
+ "BRONX|E TREMONT AVE|THIRD AVE": {
+  "borough": "BRONX",
+  "lat": 40.846659,
+  "lon": -73.896176,
+  "node": "0047975"
  },
  "BRONX|E TREMONT AVE|UNIONPORT RD": {
   "borough": "BRONX",
@@ -1208,6 +1259,12 @@
   "lon": -73.900289,
   "node": "0049428"
  },
+ "BRONX|FOWLER AVE|MORRIS PARK AVE": {
+  "borough": "BRONX",
+  "lat": 40.847001,
+  "lon": -73.858701,
+  "node": "0052705"
+ },
  "BRONX|GARRISON AVE|E 156TH ST": {
   "borough": "BRONX",
   "lat": 40.81356,
@@ -1235,11 +1292,17 @@
  "BRONX|GRAND CONCOURSE S VC RD|E 176TH ST": {
   "error": "'GRAND CONCOURSE S VC RD' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
  },
+ "BRONX|GRAND CONCOURSE S VC RD|E BURNSIDE A": {
+  "error": "'GRAND CONCOURSE S VC RD' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
+ },
  "BRONX|GRAND CONCOURSE S VC RD|EASTBURN AVE": {
   "error": "'GRAND CONCOURSE S VC RD' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
  },
  "BRONX|GRAND CONCOURSE SVC RD|E 176TH ST": {
   "error": "GRAND CONCOURSE SERVICE ROAD IS AN INVALID STREET NAME FOR THIS LOCATION"
+ },
+ "BRONX|GRAND CONCOURSE SVC RD|E BURNSIDE A": {
+  "error": "'E BURNSIDE A' NOT RECOGNIZED. IS IT 'EAST BURNSIDE AVENUE'?"
  },
  "BRONX|GRAND CONCOURSE SVC RD|EASTBURN AVE": {
   "error": "GRAND CONCOURSE SERVICE ROAD IS AN INVALID STREET NAME FOR THIS LOCATION"
@@ -1391,6 +1454,12 @@
  "BRONX|GUN HILL ROAD|EASTCHESTER RD": {
   "error": "STREETS INTERSECT MORE THAN TWICE - USE NODE AS INPUT"
  },
+ "BRONX|HALLECK ST|E BAY AVE": {
+  "borough": "BRONX",
+  "lat": 40.809409,
+  "lon": -73.880297,
+  "node": "0047596"
+ },
  "BRONX|HARDING AVE|CALHOUN AVE": {
   "borough": "BRONX",
   "lat": 40.815667,
@@ -1447,6 +1516,12 @@
  },
  "BRONX|INTERVALE AVE|FOX ST": {
   "error": "STREETS INTERSECT TWICE- FT BETWEEN INTERSECTIONS. COMPASS DIRECTION REQ'D (2 nút cách nhau > 150 m)"
+ },
+ "BRONX|JACKSON AVE|E 152ND ST": {
+  "borough": "BRONX",
+  "lat": 40.816032,
+  "lon": -73.908081,
+  "node": "0043274"
  },
  "BRONX|JARVIS AVE|ZULETTE AVE": {
   "borough": "BRONX",
@@ -1568,6 +1643,12 @@
   "lon": -73.887228,
   "node": "0048175"
  },
+ "BRONX|LONGWOOD AVE|BECK ST": {
+  "borough": "BRONX",
+  "lat": 40.817245,
+  "lon": -73.897786,
+  "node": "0047323"
+ },
  "BRONX|LONGWOOD AVE|HEWITT PL": {
   "borough": "BRONX",
   "lat": 40.818595,
@@ -1591,6 +1672,12 @@
   "lat": 40.862721,
   "lon": -73.840823,
   "node": "0053970"
+ },
+ "BRONX|MACOMBES RD|CRO MWELL AVE": {
+  "error": "'MACOMBES RD' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
+ },
+ "BRONX|MACOMBES RD|CROMWELL AVE": {
+  "error": "'MACOMBES RD' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
  },
  "BRONX|MARBLE HILL AVE|W 230TH ST": {
   "borough": "BRONX",
@@ -1621,6 +1708,18 @@
   "lat": 40.840508,
   "lon": -73.855144,
   "node": "0052772"
+ },
+ "BRONX|MORRIS AVE|E 165TH ST": {
+  "borough": "BRONX",
+  "lat": 40.82929,
+  "lon": -73.91641,
+  "node": "0044059"
+ },
+ "BRONX|MORRIS AVE|E 166TH ST": {
+  "borough": "BRONX",
+  "lat": 40.830536,
+  "lon": -73.9157,
+  "node": "0044061"
  },
  "BRONX|MORRIS AVE|E 169TH ST": {
   "borough": "BRONX",
@@ -2288,6 +2387,12 @@
   "lon": -73.909043,
   "node": "0044768x0044769"
  },
+ "BRONX|W KINGSBRIDGE RD|DAVIDSON AVE": {
+  "borough": "BRONX",
+  "lat": 40.867677,
+  "lon": -73.898544,
+  "node": "0048759"
+ },
  "BRONX|W KINGSBRIDGE RD|KINGSBRIDGE TERR": {
   "borough": "BRONX",
   "lat": 40.870361,
@@ -2569,6 +2674,12 @@
   "lat": 40.609707,
   "lon": -74.01128,
   "node": "0013224"
+ },
+ "BROOKLYN|16TH AVE|72ND ST": {
+  "borough": "BROOKLYN",
+  "lat": 40.618029,
+  "lon": -73.999027,
+  "node": "0013423"
  },
  "BROOKLYN|16TH AVE|83RD ST": {
   "borough": "BROOKLYN",
@@ -2920,6 +3031,12 @@
   "lat": 40.628847,
   "lon": -73.998545,
   "node": "0013459"
+ },
+ "BROOKLYN|60TH ST|16TH AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.624855,
+  "lon": -73.991945,
+  "node": "0013580"
  },
  "BROOKLYN|60TH ST|17TH AVE": {
   "borough": "BROOKLYN",
@@ -3677,6 +3794,12 @@
   "lon": -73.982547,
   "node": "0013726"
  },
+ "BROOKLYN|AVE R|BEDFORD AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.606876,
+  "lon": -73.947949,
+  "node": "0017731"
+ },
  "BROOKLYN|AVE R|BURNETT ST": {
   "borough": "BROOKLYN",
   "lat": 40.609231,
@@ -3736,6 +3859,18 @@
   "lat": 40.601483,
   "lon": -73.934751,
   "node": "0024997x0024998"
+ },
+ "BROOKLYN|AVE U|MILL AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.615433,
+  "lon": -73.913875,
+  "node": "0025905"
+ },
+ "BROOKLYN|AVE U|OCEAN AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.599382,
+  "lon": -73.951404,
+  "node": "0017009"
  },
  "BROOKLYN|AVE U|OCEAN PKWY": {
   "borough": "BROOKLYN",
@@ -3802,6 +3937,18 @@
   "lat": 40.587305,
   "lon": -73.960349,
   "node": "0016789"
+ },
+ "BROOKLYN|AVENUE L|E 53RD ST": {
+  "borough": "BROOKLYN",
+  "lat": 40.623744,
+  "lon": -73.92447,
+  "node": "0025744"
+ },
+ "BROOKLYN|AVENUE L|E 56TH ST": {
+  "borough": "BROOKLYN",
+  "lat": 40.62392,
+  "lon": -73.921595,
+  "node": "0025803"
  },
  "BROOKLYN|AVENUE U|FLATBUSH AVE": {
   "borough": "BROOKLYN",
@@ -3983,6 +4130,12 @@
   "lon": -73.95473,
   "node": "0018302"
  },
+ "BROOKLYN|BEDFORD AVE|CLARENDON RD": {
+  "borough": "BROOKLYN",
+  "lat": 40.642888,
+  "lon": -73.954526,
+  "node": "0018294"
+ },
  "BROOKLYN|BEDFORD AVE|CLYMER ST": {
   "borough": "BROOKLYN",
   "lat": 40.70648,
@@ -4018,6 +4171,12 @@
   "lat": 40.671873,
   "lon": -73.954636,
   "node": "0018896"
+ },
+ "BROOKLYN|BEDFORD AVE|STERLING ST": {
+  "borough": "BROOKLYN",
+  "lat": 40.662737,
+  "lon": -73.957122,
+  "node": "0018875"
  },
  "BROOKLYN|BEDFORD AVE|VOORHIES AVE": {
   "borough": "BROOKLYN",
@@ -4649,6 +4808,12 @@
   "lon": -73.942808,
   "node": "0027312"
  },
+ "BROOKLYN|DEKALB AVE|WILSON AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.699628,
+  "lon": -73.923832,
+  "node": "0027750"
+ },
  "BROOKLYN|DITMAS AVE|E 94TH ST": {
   "borough": "BROOKLYN",
   "lat": 40.649983,
@@ -4762,6 +4927,12 @@
   "lat": 40.6248,
   "lon": -73.942646,
   "node": "0025412"
+ },
+ "BROOKLYN|E 35TH ST|CHURCH AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.651066,
+  "lon": -73.944772,
+  "node": "0018503"
  },
  "BROOKLYN|E 48 ST|AVE L": {
   "borough": "BROOKLYN",
@@ -5051,6 +5222,12 @@
   "lon": -73.86317,
   "node": "0031388"
  },
+ "BROOKLYN|ELDERT LN|LIBER TY AVE": {
+  "error": "'LIBER TY AVE' NOT RECOGNIZED. THERE ARE 005 SIMILAR NAMES."
+ },
+ "BROOKLYN|ELDERT LN|LIBERTY AVE": {
+  "error": "STREETS INTERSECT TWICE- FT BETWEEN INTERSECTIONS. COMPASS DIRECTION REQ'D"
+ },
  "BROOKLYN|EMMONS AVE|COYLE ST": {
   "borough": "BROOKLYN",
   "lat": 40.584065,
@@ -5248,6 +5425,12 @@
  },
  "BROOKLYN|FLATBUSH AVE|LA FAYETTE ST": {
   "error": "'LA FAYETTE ST' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
+ },
+ "BROOKLYN|FLATBUSH AVE|LAFAYETTE AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.686683,
+  "lon": -73.979364,
+  "node": "0015093"
  },
  "BROOKLYN|FLATBUSH AVE|LAFAYETTE ST": {
   "error": "LAFAYETTE STREET & FLATBUSH AVENUE DO NOT INTERSECT"
@@ -6026,6 +6209,12 @@
   "lon": -73.870697,
   "node": "0031249"
  },
+ "BROOKLYN|LIBERTY AVE|ELD ERT LN": {
+  "error": "'ELD ERT LN' NOT RECOGNIZED. THERE ARE 003 SIMILAR NAMES."
+ },
+ "BROOKLYN|LIBERTY AVE|ELDERT LN": {
+  "error": "STREETS INTERSECT TWICE- FT BETWEEN INTERSECTIONS. COMPASS DIRECTION REQ'D"
+ },
  "BROOKLYN|LINDEN BLVD SVC R D|ASHFORD ST": {
   "error": "'LINDEN BLVD SVC R D' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
  },
@@ -6443,6 +6632,12 @@
   "lon": -73.994848,
   "node": "0014093"
  },
+ "BROOKLYN|NEW YORK AVE|ATLANTIC AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.67832,
+  "lon": -73.946919,
+  "node": "0019026"
+ },
  "BROOKLYN|NEW YORK AVE|EMPIRE BLVD": {
   "borough": "BROOKLYN",
   "lat": 40.664083,
@@ -6514,6 +6709,12 @@
   "lat": 40.69133,
   "lon": -73.951759,
   "node": "0019745"
+ },
+ "BROOKLYN|NOSTRAND AVE|FENIMORE ST": {
+  "borough": "BROOKLYN",
+  "lat": 40.658694,
+  "lon": -73.950417,
+  "node": "0018453"
  },
  "BROOKLYN|NOSTRAND AVE|GATES AVE": {
   "borough": "BROOKLYN",
@@ -6592,6 +6793,12 @@
   "lat": 40.604029,
   "lon": -73.952294,
   "node": "0017015"
+ },
+ "BROOKLYN|OCEAN AVE|AVE U": {
+  "borough": "BROOKLYN",
+  "lat": 40.599382,
+  "lon": -73.951404,
+  "node": "0017009"
  },
  "BROOKLYN|OCEAN AVE|AVE V": {
   "borough": "BROOKLYN",
@@ -6844,6 +7051,12 @@
   "lat": 40.696302,
   "lon": -73.975441,
   "node": "0019211"
+ },
+ "BROOKLYN|PARK AVE|N PORTLAND AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.696184,
+  "lon": -73.976399,
+  "node": "0019118x0019120"
  },
  "BROOKLYN|PARK AVE|WAVERLY AVE": {
   "borough": "BROOKLYN",
@@ -7292,6 +7505,12 @@
   "lon": -73.952849,
   "node": "0018967"
  },
+ "BROOKLYN|ROGERS AVE|STERLING ST": {
+  "borough": "BROOKLYN",
+  "lat": 40.662947,
+  "lon": -73.953784,
+  "node": "0018934"
+ },
  "BROOKLYN|ROGERS AVE|TILDEN AVE": {
   "borough": "BROOKLYN",
   "lat": 40.646771,
@@ -7303,6 +7522,12 @@
  },
  "BROOKLYN|RUTLAND AVE|ROGERS AVE": {
   "error": "'RUTLAND AVE' NOT RECOGNIZED. THERE ARE 004 SIMILAR NAMES."
+ },
+ "BROOKLYN|RUTLAND RD|TROY AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.660235,
+  "lon": -73.937112,
+  "node": "0026113"
  },
  "BROOKLYN|S 5TH ST|DRIGGS AVE": {
   "borough": "BROOKLYN",
@@ -7393,6 +7618,9 @@
   "lat": 40.630385,
   "lon": -73.895,
   "node": "0028527"
+ },
+ "BROOKLYN|SHEEPSHEAD BAY RD|SHORE PKWY": {
+  "error": "STREETS INTERSECT MORE THAN TWICE - USE NODE AS INPUT"
  },
  "BROOKLYN|SHELL RD|BOUCK CT": {
   "borough": "BROOKLYN",
@@ -7748,6 +7976,12 @@
   "lon": -73.936263,
   "node": "0026764"
  },
+ "BROOKLYN|TROY AVE|RUTLAND RD": {
+  "borough": "BROOKLYN",
+  "lat": 40.660235,
+  "lon": -73.937112,
+  "node": "0026113"
+ },
  "BROOKLYN|TROY AVE|UNION ST": {
   "borough": "BROOKLYN",
   "lat": 40.668129,
@@ -7853,6 +8087,12 @@
   "lon": -73.884581,
   "node": "0029008"
  },
+ "BROOKLYN|VANDALIA AVE|ERSKINE ST": {
+  "borough": "BROOKLYN",
+  "lat": 40.657663,
+  "lon": -73.868771,
+  "node": "0030970x9031483"
+ },
  "BROOKLYN|VANDERBILT AVE|GREENE AVE": {
   "borough": "BROOKLYN",
   "lat": 40.686403,
@@ -7952,11 +8192,23 @@
   "lon": -73.915568,
   "node": "0026525"
  },
+ "BROOKLYN|WILLOUGHBY AVE|CLASSON AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.692425,
+  "lon": -73.960737,
+  "node": "0019542"
+ },
  "BROOKLYN|WILLOUGHBY AVE|LEWIS AVE": {
   "borough": "BROOKLYN",
   "lat": 40.695218,
   "lon": -73.937483,
   "node": "0027393"
+ },
+ "BROOKLYN|WILSON AVE|DEKALB AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.699628,
+  "lon": -73.923832,
+  "node": "0027750"
  },
  "BROOKLYN|WILSON AVE|HALSEY ST": {
   "borough": "BROOKLYN",
@@ -8026,6 +8278,12 @@
   "lat": 40.765253,
   "lon": -73.995087,
   "node": "0021316"
+ },
+ "MANHATTAN|11TH AVE|W 51ST ST": {
+  "borough": "MANHATTAN",
+  "lat": 40.766505,
+  "lon": -73.994173,
+  "node": "0021318"
  },
  "MANHATTAN|11TH AVE|W 56TH ST": {
   "borough": "MANHATTAN",
@@ -8116,6 +8374,12 @@
   "lat": 40.783248,
   "lon": -73.944723,
   "node": "0023799"
+ },
+ "MANHATTAN|2ND AVE|E 100TH ST": {
+  "borough": "MANHATTAN",
+  "lat": 40.786808,
+  "lon": -73.94523,
+  "node": "0023818"
  },
  "MANHATTAN|2ND AVE|E 17TH ST": {
   "borough": "MANHATTAN",
@@ -8267,6 +8531,12 @@
   "lon": -73.996196,
   "node": "0021252"
  },
+ "MANHATTAN|8TH AVE|W 49TH ST": {
+  "borough": "MANHATTAN",
+  "lat": 40.76166,
+  "lon": -73.986561,
+  "node": "0021419"
+ },
  "MANHATTAN|9TH AVE|W 28TH ST": {
   "borough": "MANHATTAN",
   "lat": 40.749638,
@@ -8287,6 +8557,12 @@
   "lat": 40.800659,
   "lon": -73.954392,
   "node": "0024064"
+ },
+ "MANHATTAN|ADAM CLAYTON POWELL JR BLVD|W 125TH ST": {
+  "borough": "MANHATTAN",
+  "lat": 40.808973,
+  "lon": -73.948325,
+  "node": "0024215"
  },
  "MANHATTAN|ADAM CLAYTON POWELL JR BLVD|W 138TH": {
   "borough": "MANHATTAN",
@@ -8636,6 +8912,12 @@
   "lon": -73.977684,
   "node": "0021829"
  },
+ "MANHATTAN|E 52ND ST|1ST AVE": {
+  "borough": "MANHATTAN",
+  "lat": 40.755131,
+  "lon": -73.965241,
+  "node": "0022745"
+ },
  "MANHATTAN|E 62ND ST|1ST AVE": {
   "borough": "MANHATTAN",
   "lat": 40.761486,
@@ -8695,6 +8977,12 @@
   "lat": 40.725432,
   "lon": -73.996771,
   "node": "0020597"
+ },
+ "MANHATTAN|E HOUSTON ST|PITT ST": {
+  "borough": "MANHATTAN",
+  "lat": 40.72071,
+  "lon": -73.981309,
+  "node": "0020960"
  },
  "MANHATTAN|ESSEX ST|DELANCEY ST": {
   "borough": "MANHATTAN",
@@ -8908,6 +9196,12 @@
   "lat": 40.748986,
   "lon": -73.979955,
   "node": "0021512"
+ },
+ "MANHATTAN|PARK AVE|E 61ST ST": {
+  "borough": "MANHATTAN",
+  "lat": 40.764162,
+  "lon": -73.96889,
+  "node": "0022700"
  },
  "MANHATTAN|PARK AVE|E 66TH ST": {
   "borough": "MANHATTAN",
@@ -9131,6 +9425,12 @@
   "lon": -74.001324,
   "node": "0021136"
  },
+ "MANHATTAN|W 29TH ST|11TH AVE": {
+  "borough": "MANHATTAN",
+  "lat": 40.752644,
+  "lon": -74.004273,
+  "node": "0021142"
+ },
  "MANHATTAN|W 41ST ST|DYER AVE": {
   "borough": "MANHATTAN",
   "lat": 40.758377,
@@ -9347,6 +9647,12 @@
   "lon": -73.84312,
   "node": "0032623"
  },
+ "QUEENS|103RD AVE|127TH ST": {
+  "borough": "QUEENS",
+  "lat": 40.689892,
+  "lon": -73.818187,
+  "node": "0034743"
+ },
  "QUEENS|107TH AVE|111TH ST": {
   "borough": "QUEENS",
   "lat": 40.682461,
@@ -9491,6 +9797,12 @@
   "lon": -73.785837,
   "node": "0036433"
  },
+ "QUEENS|116TH AVE|225TH ST": {
+  "borough": "QUEENS",
+  "lat": 40.695467,
+  "lon": -73.734882,
+  "node": "0040228"
+ },
  "QUEENS|116TH AVE|231ST ST": {
   "borough": "QUEENS",
   "lat": 40.693885,
@@ -9610,6 +9922,15 @@
   "lat": 40.672668,
   "lon": -73.770287,
   "node": "0036749"
+ },
+ "QUEENS|137TH AVE|GUY R BREWER BLVD": {
+  "borough": "QUEENS",
+  "lat": 40.671828,
+  "lon": -73.774497,
+  "node": "0036661"
+ },
+ "QUEENS|137TH AVE|GUY RBREWER BLVD": {
+  "error": "'GUY RBREWER BLVD' NOT RECOGNIZED. THERE ARE 003 SIMILAR NAMES."
  },
  "QUEENS|137TH AVE|SOUTHGATE ST": {
   "borough": "QUEENS",
@@ -9935,6 +10256,12 @@
   "lon": -73.77551,
   "node": "0058924"
  },
+ "QUEENS|188TH ST|UNION TPKE": {
+  "borough": "QUEENS",
+  "lat": 40.729213,
+  "lon": -73.781162,
+  "node": "0058789"
+ },
  "QUEENS|193RD ST|81ST AVE": {
   "borough": "QUEENS",
   "lat": 40.72843,
@@ -10054,6 +10381,12 @@
   "lat": 40.753996,
   "lon": -73.94243,
   "node": "0041322"
+ },
+ "QUEENS|21ST ST|ASTORIA PARK S": {
+  "error": "STREETS INTERSECT TWICE- FT BETWEEN INTERSECTIONS. COMPASS DIRECTION REQ'D"
+ },
+ "QUEENS|21ST ST|ASTORIAPARK S": {
+  "error": "'ASTORIAPARK S' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
  },
  "QUEENS|222ND ST|97TH AVE": {
   "borough": "QUEENS",
@@ -10235,6 +10568,12 @@
   "lon": -73.797346,
   "node": "0059169"
  },
+ "QUEENS|33RD ST|30TH AVE": {
+  "borough": "QUEENS",
+  "lat": 40.766153,
+  "lon": -73.919778,
+  "node": "0041741"
+ },
  "QUEENS|33RD ST|BROADWAY": {
   "borough": "QUEENS",
   "lat": 40.761226,
@@ -10270,6 +10609,12 @@
   "lat": 40.752375,
   "lon": -73.879103,
   "node": "0046768"
+ },
+ "QUEENS|36TH AVE|12TH ST": {
+  "borough": "QUEENS",
+  "lat": 40.760802,
+  "lon": -73.939143,
+  "node": "0041413"
  },
  "QUEENS|36TH AVE|215TH PL": {
   "borough": "QUEENS",
@@ -10577,6 +10922,12 @@
   "lon": -73.849525,
   "node": "0032539"
  },
+ "QUEENS|72ND AVE|141ST ST": {
+  "borough": "QUEENS",
+  "lat": 40.726047,
+  "lon": -73.824001,
+  "node": "0054889"
+ },
  "QUEENS|73RD AVE|153RD ST": {
   "borough": "QUEENS",
   "lat": 40.726605,
@@ -10840,6 +11191,9 @@
   "lat": 40.769141,
   "lon": -73.91059,
   "node": "0041877x0041943"
+ },
+ "QUEENS|ASTORIA PARK S|21ST ST": {
+  "error": "STREETS INTERSECT TWICE- FT BETWEEN INTERSECTIONS. COMPASS DIRECTION REQ'D"
  },
  "QUEENS|ATLANTIC AVE|102ND ST": {
   "borough": "QUEENS",
@@ -11210,6 +11564,12 @@
   "lon": -73.895813,
   "node": "9037678"
  },
+ "QUEENS|BROADWAY|BAXTER AVE": {
+  "borough": "QUEENS",
+  "lat": 40.743973,
+  "lon": -73.885095,
+  "node": "0046674"
+ },
  "QUEENS|BROADWAY|STEINWAY ST": {
   "borough": "QUEENS",
   "lat": 40.758975,
@@ -11288,6 +11648,12 @@
   "lon": -73.773478,
   "node": "0059645x0059775"
  },
+ "QUEENS|CLINTONVILLE ST|8TH AVE": {
+  "borough": "QUEENS",
+  "lat": 40.794463,
+  "lon": -73.81356,
+  "node": "0056489"
+ },
  "QUEENS|CLINTONVILLE ST|LOCKE AVE": {
   "borough": "QUEENS",
   "lat": 40.784682,
@@ -11324,6 +11690,12 @@
   "lon": -73.83453,
   "node": "0055424"
  },
+ "QUEENS|COLLEGE POINT BLVD|57TH RD": {
+  "borough": "QUEENS",
+  "lat": 40.74689,
+  "lon": -73.834697,
+  "node": "0055396"
+ },
  "QUEENS|COLLEGE POINT BLVD|ROOSEVELT AVE": {
   "borough": "QUEENS",
   "lat": 40.758202,
@@ -11359,6 +11731,12 @@
   "lat": 40.708448,
   "lon": -73.871861,
   "node": "0066720"
+ },
+ "QUEENS|COOPER AVE|88TH ST": {
+  "borough": "QUEENS",
+  "lat": 40.710779,
+  "lon": -73.86501,
+  "node": "0032237"
  },
  "QUEENS|CRESCENT ST|33RD AVE": {
   "borough": "QUEENS",
@@ -12080,6 +12458,12 @@
  "QUEENS|GRAND CENTRAL PKWY|RADNOR ST": {
   "error": "STREETS INTERSECT TWICE- FT BETWEEN INTERSECTIONS. COMPASS DIRECTION REQ'D"
  },
+ "QUEENS|GREENPOINT AVE|BORDEN AVE": {
+  "borough": "QUEENS",
+  "lat": 40.736988,
+  "lon": -73.931214,
+  "node": "0040817x0040820"
+ },
  "QUEENS|GUY R BREWER BLVD|120TH AVE": {
   "borough": "QUEENS",
   "lat": 40.680719,
@@ -12170,6 +12554,12 @@
   "lon": -73.818329,
   "node": "0034792"
  },
+ "QUEENS|HILLSIDE AVE|166TH ST": {
+  "borough": "QUEENS",
+  "lat": 40.709533,
+  "lon": -73.796394,
+  "node": "0037051"
+ },
  "QUEENS|HILLSIDE AVE|178TH ST": {
   "borough": "QUEENS",
   "lat": 40.712285,
@@ -12223,6 +12613,12 @@
   "lat": 40.735568,
   "lon": -73.71654,
   "node": "0062729"
+ },
+ "QUEENS|HILLSIDE AVE|263RD ST": {
+  "borough": "QUEENS",
+  "lat": 40.737923,
+  "lon": -73.705574,
+  "node": "0062855"
  },
  "QUEENS|HILLSIDE AVE|AVE C": {
   "borough": "QUEENS",
@@ -12326,6 +12722,9 @@
  "QUEENS|HORACE HARDING EX PRESSWAY|PECK AVE": {
   "error": "'HORACE HARDING EX PRESSWAY' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
  },
+ "QUEENS|HORACE HARDING EX PWY WEST|LITTLE NECK PKWY": {
+  "error": "'HORACE HARDING EX PWY WEST' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
+ },
  "QUEENS|HORACE HARDING EX PWY|108TH ST": {
   "error": "'HORACE HARDING EX PWY' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
  },
@@ -12379,6 +12778,9 @@
  },
  "QUEENS|HORACE HARDING EXPRESSWAY|PECK AVE": {
   "error": "STREETS INTERSECT MORE THAN TWICE - USE NODE AS INPUT"
+ },
+ "QUEENS|HORACE HARDING EXPWY WEST|LITTLE NECK PKWY": {
+  "error": "'HORACE HARDING EXPWY WEST' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
  },
  "QUEENS|HORACE HARDING EXPWY|108TH ST": {
   "borough": "QUEENS",
@@ -12503,6 +12905,12 @@
   "lon": -73.738145,
   "node": "0038560"
  },
+ "QUEENS|JACKIE ROBINSON P KWY|CYPRESS HILLS": {
+  "error": "'JACKIE ROBINSON P KWY' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
+ },
+ "QUEENS|JACKIE ROBINSON PKWY|CYPRESS HILLS": {
+  "error": "'CYPRESS HILLS' NOT RECOGNIZED. THERE ARE 005 SIMILAR NAMES."
+ },
  "QUEENS|JAMAICA AVE|102ND ST": {
   "borough": "QUEENS",
   "lat": 40.695158,
@@ -12613,6 +13021,12 @@
  },
  "QUEENS|JEWEL AVE|GRANDCENTRAL PKWY": {
   "error": "'GRANDCENTRAL PKWY' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
+ },
+ "QUEENS|JUNIPER VALLEY RD|71ST ST": {
+  "borough": "QUEENS",
+  "lat": 40.714716,
+  "lon": -73.884139,
+  "node": "0030394"
  },
  "QUEENS|JUSTICE AVE|54TH AVE": {
   "borough": "QUEENS",
@@ -13003,6 +13417,12 @@
   "lat": 40.706554,
   "lon": -73.794452,
   "node": "0037120"
+ },
+ "QUEENS|MERRICK BLVD|BAISLEY BLVD": {
+  "borough": "QUEENS",
+  "lat": 40.683786,
+  "lon": -73.76974,
+  "node": "0036845"
  },
  "QUEENS|MERRICK BLVD|BELKNAP ST": {
   "borough": "QUEENS",
@@ -13652,6 +14072,12 @@
   "lon": -73.870369,
   "node": "0049787"
  },
+ "QUEENS|QUEENS BLVD|YELLOWSTONE BLVD": {
+  "borough": "QUEENS",
+  "lat": 40.722868,
+  "lon": -73.847677,
+  "node": "0050275x0050276"
+ },
  "QUEENS|QUEENS MIDTOWN EX PWY|69TH LN": {
   "error": "'QUEENS MIDTOWN EX PWY' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
  },
@@ -13733,6 +14159,12 @@
   "lon": -73.839521,
   "node": "0031993"
  },
+ "QUEENS|ROCKAWAY BLVD|101ST AVE": {
+  "borough": "QUEENS",
+  "lat": 40.682565,
+  "lon": -73.851979,
+  "node": "0031690"
+ },
  "QUEENS|ROCKAWAY BLVD|104TH ST": {
   "borough": "QUEENS",
   "lat": 40.679274,
@@ -13750,6 +14182,12 @@
   "lat": 40.67732,
   "lon": -73.826448,
   "node": "0033802"
+ },
+ "QUEENS|ROCKAWAY BLVD|115TH ST": {
+  "borough": "QUEENS",
+  "lat": 40.676772,
+  "lon": -73.823105,
+  "node": "0033859x0033861"
  },
  "QUEENS|ROCKAWAY BLVD|122ND PL": {
   "borough": "QUEENS",
@@ -14315,6 +14753,12 @@
   "lon": -73.794214,
   "node": "0058550"
  },
+ "QUEENS|UNION TPKE|188TH ST": {
+  "borough": "QUEENS",
+  "lat": 40.729213,
+  "lon": -73.781162,
+  "node": "0058789"
+ },
  "QUEENS|UNION TPKE|210TH ST": {
   "borough": "QUEENS",
   "lat": 40.733347,
@@ -14762,6 +15206,12 @@
   "lon": -74.178885,
   "node": "0002295"
  },
+ "STATEN ISLAND|ARDEN AVE|MOSELY AVE": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.541379,
+  "lon": -74.169785,
+  "node": "0002525"
+ },
  "STATEN ISLAND|ARDEN AVE|RENSSELAER AVE": {
   "borough": "STATEN ISLAND",
   "lat": 40.54771,
@@ -14803,6 +15253,9 @@
   "lat": 40.561092,
   "lon": -74.169828,
   "node": "0003088"
+ },
+ "STATEN ISLAND|ARTHUR KILL RD|VETERANS RD W": {
+  "error": "STREETS INTERSECT MORE THAN TWICE - USE NODE AS INPUT"
  },
  "STATEN ISLAND|BARD AVE|HARVEST AVE": {
   "borough": "STATEN ISLAND",
@@ -14882,6 +15335,12 @@
   "lon": -74.089703,
   "node": "0009580"
  },
+ "STATEN ISLAND|BROADWAY|CARY AVE": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.632677,
+  "lon": -74.116836,
+  "node": "0008619"
+ },
  "STATEN ISLAND|BROADWAY|COLONIAL CT": {
   "borough": "STATEN ISLAND",
   "lat": 40.625858,
@@ -14923,6 +15382,12 @@
   "lat": 40.632677,
   "lon": -74.116836,
   "node": "0008619"
+ },
+ "STATEN ISLAND|CASTLETON AVE|BARD AVE": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.634698,
+  "lon": -74.106535,
+  "node": "0009399"
  },
  "STATEN ISLAND|CASTLETON AVE|HART BLVD": {
   "borough": "STATEN ISLAND",
@@ -14966,11 +15431,23 @@
   "lon": -74.113263,
   "node": "0008666"
  },
+ "STATEN ISLAND|CLOVE RD|CARY AVE": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.631729,
+  "lon": -74.124893,
+  "node": "0006823"
+ },
  "STATEN ISLAND|CLOVE RD|CHESHIRE PL": {
   "borough": "STATEN ISLAND",
   "lat": 40.618283,
   "lon": -74.105187,
   "node": "0008892"
+ },
+ "STATEN ISLAND|CLOVE RD|GUINEVERE LN": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.630435,
+  "lon": -74.124019,
+  "node": "0065241"
  },
  "STATEN ISLAND|CLOVE RD|HOWARD AVE": {
   "borough": "STATEN ISLAND",
@@ -15098,6 +15575,12 @@
   "lon": -74.116188,
   "node": "0008611"
  },
+ "STATEN ISLAND|FOREST AVE|CLOVE RD": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.627822,
+  "lon": -74.121258,
+  "node": "0008531"
+ },
  "STATEN ISLAND|FOREST AVE|CRYSTAL AVE": {
   "borough": "STATEN ISLAND",
   "lat": 40.624593,
@@ -15139,6 +15622,18 @@
   "lat": 40.627367,
   "lon": -74.166559,
   "node": "0003876"
+ },
+ "STATEN ISLAND|FOREST HILL RD|RICHMOND HILL RD": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.580618,
+  "lon": -74.152529,
+  "node": "0005412"
+ },
+ "STATEN ISLAND|FOREST HILL RD|ROCKLAND AVE": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.588562,
+  "lon": -74.145836,
+  "node": "0005517"
  },
  "STATEN ISLAND|FOREST HILL RD|STONE LN": {
   "borough": "STATEN ISLAND",
@@ -15269,6 +15764,12 @@
   "lon": -74.103051,
   "node": "0009457"
  },
+ "STATEN ISLAND|HENDERSON AVE|ELM ST": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.637428,
+  "lon": -74.113738,
+  "node": "0009333"
+ },
  "STATEN ISLAND|HENDERSON AVE|N BURGHER AVE": {
   "borough": "STATEN ISLAND",
   "lat": 40.637292,
@@ -15326,6 +15827,12 @@
   "lon": -74.136073,
   "node": "0004520"
  },
+ "STATEN ISLAND|HYLAN BLVD|BAY ST": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.614088,
+  "lon": -74.066133,
+  "node": "0010988"
+ },
  "STATEN ISLAND|HYLAN BLVD|BAY TERRACE": {
   "borough": "STATEN ISLAND",
   "lat": 40.552357,
@@ -15373,6 +15880,12 @@
   "lat": 40.557854,
   "lon": -74.126699,
   "node": "0005256"
+ },
+ "STATEN ISLAND|HYLAN BLVD|CLOV E RD": {
+  "error": "'CLOV E RD' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
+ },
+ "STATEN ISLAND|HYLAN BLVD|CLOVE RD": {
+  "error": "STREETS INTERSECT MORE THAN TWICE - USE NODE AS INPUT"
  },
  "STATEN ISLAND|HYLAN BLVD|CULOTTA LN": {
   "borough": "STATEN ISLAND",
@@ -15451,6 +15964,12 @@
   "lat": 40.570467,
   "lon": -74.109762,
   "node": "0007442"
+ },
+ "STATEN ISLAND|HYLAN BLVD|NORWAY AVE": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.598567,
+  "lon": -74.081702,
+  "node": "0009811"
  },
  "STATEN ISLAND|HYLAN BLVD|PARKINSON AVE": {
   "borough": "STATEN ISLAND",
@@ -15722,11 +16241,23 @@
   "lon": -74.098286,
   "node": "0008991x0071612"
  },
+ "STATEN ISLAND|NARROWS RD N|FINGERBOARD RD": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.604397,
+  "lon": -74.068997,
+  "node": "0010107"
+ },
  "STATEN ISLAND|NARROWS RD N|TARGEE ST": {
   "borough": "STATEN ISLAND",
   "lat": 40.608726,
   "lon": -74.088378,
   "node": "0009179"
+ },
+ "STATEN ISLAND|NARROWS RD S|FINGERBOARD RD": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.603626,
+  "lon": -74.069302,
+  "node": "0010105"
  },
  "STATEN ISLAND|NARROWS RD|C LOVE RD": {
   "error": "'C LOVE RD' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
@@ -15793,6 +16324,12 @@
   "lat": 40.520919,
   "lon": -74.235112,
   "node": "0000372"
+ },
+ "STATEN ISLAND|POST AVE|CLOVE RD": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.631729,
+  "lon": -74.124893,
+  "node": "0006823"
  },
  "STATEN ISLAND|POST AVE|HEBERTON AVE": {
   "borough": "STATEN ISLAND",
@@ -15916,6 +16453,12 @@
   "lat": 40.582948,
   "lon": -74.156865,
   "node": "0005351"
+ },
+ "STATEN ISLAND|RICHMOND HILL RD|FOREST HILL RD": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.580618,
+  "lon": -74.152529,
+  "node": "0005412"
  },
  "STATEN ISLAND|RICHMOND HILL RD|LAMPED LOOP": {
   "error": "STREETS INTERSECT TWICE- FT BETWEEN INTERSECTIONS. COMPASS DIRECTION REQ'D (2 nút cách nhau > 150 m)"
@@ -16337,6 +16880,12 @@
   "lon": -74.08721,
   "node": "0010361"
  },
+ "STATEN ISLAND|VETERANS RD W|A RTHUR KILL RD": {
+  "error": "'A RTHUR KILL RD' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
+ },
+ "STATEN ISLAND|VETERANS RD W|ARTHUR KILL RD": {
+  "error": "STREETS INTERSECT MORE THAN TWICE - USE NODE AS INPUT"
+ },
  "STATEN ISLAND|VICTORY BLVD|ALBERTA AVE": {
   "borough": "STATEN ISLAND",
   "lat": 40.590747,
@@ -16493,10 +17042,22 @@
   "lon": -74.140605,
   "node": "0005615"
  },
+ "STATEN ISLAND|WOOLLEY AVE|VICTORY BLVD": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.611306,
+  "lon": -74.141203,
+  "node": "0006307"
+ },
  "STATEN ISLAND|YORK AVE|CARLYLE ST": {
   "borough": "STATEN ISLAND",
   "lat": 40.642029,
   "lon": -74.087698,
   "node": "0009620"
+ },
+ "STATEN ISLAND|YUKON AVE|RICHMOND AVE": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.576812,
+  "lon": -74.169744,
+  "node": "0003110x0065780"
  }
 }

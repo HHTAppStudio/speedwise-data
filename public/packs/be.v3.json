@@ -1,7 +1,7 @@
 {
   "region": "BE",
-  "version": 2,
-  "generatedAt": "2026-11-02T11:12:28Z",
+  "version": 3,
+  "generatedAt": "2026-11-23T12:48:34Z",
   "unit": "kmh",
   "cameras": [
     {
@@ -1463,8 +1463,8 @@
     {
       "id": "be-be-bxl-speedcameras-sjm131gatso",
       "type": "speed",
-      "lat": 50.8587,
-      "lon": 4.3118,
+      "lat": 50.8585,
+      "lon": 4.3116,
       "heading": null,
       "postedLimit": null,
       "roadName": "Boulevard Louis Mettewie · vers Koekelberg",
@@ -1479,8 +1479,8 @@
     {
       "id": "be-be-bxl-speedcameras-sjm132gatso",
       "type": "speed",
-      "lat": 50.8592,
-      "lon": 4.3119,
+      "lat": 50.8594,
+      "lon": 4.3122,
       "heading": null,
       "postedLimit": null,
       "roadName": "Boulevard Louis Mettewie · vers Anderlecht",

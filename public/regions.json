@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "regions": [
     {
       "code": "US-NY",
@@ -7,10 +7,10 @@
       "countryCode": "US",
       "countryName": "United States",
       "status": "full",
-      "cameraCount": 2879,
-      "updatedAt": "2026-11-16",
-      "packURL": "packs/us-ny.v6.json",
-      "packVersion": 6,
+      "cameraCount": 3012,
+      "updatedAt": "2026-11-23",
+      "packURL": "packs/us-ny.v7.json",
+      "packVersion": 7,
       "coverageNote": "NYC school zones & red lights (located from city ticket data)"
     },
     {
@@ -32,9 +32,9 @@
       "countryName": "United States",
       "status": "full",
       "cameraCount": 288,
-      "updatedAt": "2026-11-16",
-      "packURL": "packs/us-dc.v10.json",
-      "packVersion": 10,
+      "updatedAt": "2026-11-23",
+      "packURL": "packs/us-dc.v11.json",
+      "packVersion": 11,
       "coverageNote": "Washington, DC"
     },
     {
@@ -72,9 +72,9 @@
       "countryName": "United States",
       "status": "full",
       "cameraCount": 74,
-      "updatedAt": "2026-11-16",
-      "packURL": "packs/us-ca.v3.json",
-      "packVersion": 3,
+      "updatedAt": "2026-11-23",
+      "packURL": "packs/us-ca.v4.json",
+      "packVersion": 4,
       "coverageNote": "San Francisco"
     },
     {
@@ -200,9 +200,9 @@
       "countryName": "United States",
       "status": "full",
       "cameraCount": 35,
-      "updatedAt": "2026-11-16",
-      "packURL": "packs/us-va.v10.json",
-      "packVersion": 10,
+      "updatedAt": "2026-11-23",
+      "packURL": "packs/us-va.v11.json",
+      "packVersion": 11,
       "coverageNote": "Arlington County"
     },
     {
@@ -212,9 +212,9 @@
       "countryName": "United States",
       "status": "full",
       "cameraCount": 127,
-      "updatedAt": "2026-11-16",
-      "packURL": "packs/us-wa.v9.json",
-      "packVersion": 9,
+      "updatedAt": "2026-11-23",
+      "packURL": "packs/us-wa.v10.json",
+      "packVersion": 10,
       "coverageNote": "Seattle, Tacoma, Bellevue"
     },
     {
@@ -295,10 +295,10 @@
       "countryCode": "CA",
       "countryName": "Canada",
       "status": "full",
-      "cameraCount": 815,
-      "updatedAt": "2026-11-16",
-      "packURL": "packs/ca.v9.json",
-      "packVersion": 9,
+      "cameraCount": 817,
+      "updatedAt": "2026-11-23",
+      "packURL": "packs/ca.v10.json",
+      "packVersion": 10,
       "coverageNote": "Québec, Toronto, Ottawa, York Region, Hamilton, Peel Region, Kingston, Edmonton, Calgary"
     },
     {
@@ -646,9 +646,9 @@
       "countryName": "Taiwan",
       "status": "full",
       "cameraCount": 1905,
-      "updatedAt": "2026-11-16",
-      "packURL": "packs/tw.v9.json",
-      "packVersion": 9,
+      "updatedAt": "2026-11-23",
+      "packURL": "packs/tw.v10.json",
+      "packVersion": 10,
       "coverageNote": "Taiwan (National Police Agency, nationwide), New Taipei"
     },
     {
@@ -757,9 +757,9 @@
       "countryName": "Colombia",
       "status": "full",
       "cameraCount": 40,
-      "updatedAt": "2026-11-16",
-      "packURL": "packs/co.v5.json",
-      "packVersion": 5,
+      "updatedAt": "2026-11-23",
+      "packURL": "packs/co.v6.json",
+      "packVersion": 6,
       "coverageNote": "Bogotá"
     }
   ],
@@ -772,7 +772,7 @@
       "license": "CC BY 4.0",
       "attribution": "Automated Safety Cameras © District Department of Transportation, Government of the District of Columbia, licensed under CC BY 4.0.",
       "landingURL": "https://opendata.dc.gov/datasets/DCGIS::automated-safety-cameras",
-      "updatedAt": "2026-11-15",
+      "updatedAt": "2026-11-23",
       "cameraCount": 288
     },
     {
@@ -827,7 +827,7 @@
       "license": "ODC PDDL",
       "attribution": "Speed camera locations: SFMTA via DataSF, Open Data Commons Public Domain Dedication and License (PDDL).",
       "landingURL": "https://data.sf.gov/d/d5uh-bk84",
-      "updatedAt": "2026-08-25",
+      "updatedAt": "2026-11-20",
       "cameraCount": 56
     },
     {
@@ -904,7 +904,7 @@
       "license": "© Arlington County, Virginia",
       "attribution": "Photo speed camera locations © Arlington County, Virginia, Department of Environmental Services.",
       "landingURL": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_DES_Signal_PhotoSpeed_Cameras_pnt/FeatureServer/0",
-      "updatedAt": "2026-11-16",
+      "updatedAt": "2026-11-23",
       "cameraCount": 35
     },
     {
@@ -915,7 +915,7 @@
       "license": "Not specified",
       "attribution": "Automated enforcement locations: City of Tacoma.",
       "landingURL": "https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/AutomatedEnforcementLocations_Tacoma/FeatureServer/0",
-      "updatedAt": "2026-11-15",
+      "updatedAt": "2026-11-23",
       "cameraCount": 22
     },
     {
@@ -948,8 +948,8 @@
       "license": "NYC Open Data Terms of Use",
       "attribution": "Derived from NYC Department of Finance parking & camera violation data, NYC Open Data.",
       "landingURL": "https://data.cityofnewyork.us/City-Government/Parking-Violations-Issued-Fiscal-Year-2027/pvqr-7yc4",
-      "updatedAt": "2026-09-27",
-      "cameraCount": 2879
+      "updatedAt": "2026-10-27",
+      "cameraCount": 3012
     },
     {
       "id": "qc-mtmd",
@@ -970,7 +970,7 @@
       "license": "Open Government Licence – Toronto",
       "attribution": "Contains information licensed under the Open Government Licence – Toronto.",
       "landingURL": "https://open.toronto.ca/dataset/red-light-cameras/",
-      "updatedAt": "2026-11-14",
+      "updatedAt": "2026-11-21",
       "cameraCount": 295
     },
     {
@@ -1003,7 +1003,7 @@
       "license": "City of Hamilton Open Data Licence",
       "attribution": "Red light camera locations: City of Hamilton, City of Hamilton Open Data Licence.",
       "landingURL": "https://open.hamilton.ca/datasets/d880b4ad9b5c4e44b073d6d007e4df68",
-      "updatedAt": "2026-11-14",
+      "updatedAt": "2026-11-21",
       "cameraCount": 51
     },
     {
@@ -1036,8 +1036,8 @@
       "license": "Open Government Licence – Edmonton",
       "attribution": "Intersection safety device locations: City of Edmonton, Open Government Licence – Edmonton.",
       "landingURL": "https://data.edmonton.ca/d/7fnd-72gr",
-      "updatedAt": "2026-11-09",
-      "cameraCount": 67
+      "updatedAt": "2026-11-23",
+      "cameraCount": 69
     },
     {
       "id": "cal-isc",
@@ -1102,7 +1102,7 @@
       "license": "CC BY 4.0",
       "attribution": "Cámaras Salvavidas © Secretaría Distrital de Movilidad de Bogotá, licensed under CC BY 4.0.",
       "landingURL": "https://datosabiertos.bogota.gov.co/dataset/camaras-salvavidas-bogota-d-c",
-      "updatedAt": null,
+      "updatedAt": "2026-08-24",
       "cameraCount": 40
     },
     {
@@ -1256,7 +1256,7 @@
       "license": "Open Government Data License, version 1.0 (Taiwan)",
       "attribution": "測速執法設置點: National Police Agency, Ministry of the Interior, Open Government Data License, version 1.0.",
       "landingURL": "https://data.gov.tw/dataset/7320",
-      "updatedAt": "2026-11-16",
+      "updatedAt": "2026-11-23",
       "cameraCount": 1885
     },
     {
