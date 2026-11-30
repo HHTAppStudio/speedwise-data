@@ -1,7 +1,7 @@
 {
   "region": "US-NY",
-  "version": 7,
-  "generatedAt": "2026-11-23T12:48:34Z",
+  "version": 8,
+  "generatedAt": "2026-11-30T13:44:24Z",
   "unit": "mph",
   "cameras": [
     {
@@ -17040,22 +17040,6 @@
       "sourceId": "nyc-dof-derived",
       "confidence": 65,
       "lastConfirmedAt": "2026-10-26T00:00:00Z",
-      "confirmCount": 0,
-      "denyCount": 0,
-      "active": true
-    },
-    {
-      "id": "us-ny-nyc-dof-derived-sz0012015nb",
-      "type": "schoolZone",
-      "lat": 40.635373,
-      "lon": -74.029134,
-      "heading": 0,
-      "postedLimit": null,
-      "roadName": "Ridge Blvd & Ovington Ave",
-      "source": "openData",
-      "sourceId": "nyc-dof-derived",
-      "confidence": 65,
-      "lastConfirmedAt": "2026-05-09T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -34613,22 +34597,6 @@
       "active": true
     },
     {
-      "id": "us-ny-nyc-dof-derived-sz0039319nb",
-      "type": "schoolZone",
-      "lat": 40.663421,
-      "lon": -73.736999,
-      "heading": 0,
-      "postedLimit": null,
-      "roadName": "243rd St & 141st Ave",
-      "source": "openData",
-      "sourceId": "nyc-dof-derived",
-      "confidence": 65,
-      "lastConfirmedAt": "2026-07-18T00:00:00Z",
-      "confirmCount": 0,
-      "denyCount": 0,
-      "active": true
-    },
-    {
       "id": "us-ny-nyc-dof-derived-sz0039325wb",
       "type": "schoolZone",
       "lat": 40.665614,
@@ -35232,22 +35200,6 @@
       "sourceId": "nyc-dof-derived",
       "confidence": 65,
       "lastConfirmedAt": "2026-10-27T00:00:00Z",
-      "confirmCount": 0,
-      "denyCount": 0,
-      "active": true
-    },
-    {
-      "id": "us-ny-nyc-dof-derived-sz0040292x0040371wb",
-      "type": "schoolZone",
-      "lat": 40.688542,
-      "lon": -73.730931,
-      "heading": 270,
-      "postedLimit": null,
-      "roadName": "119th Ave (235th St - 230th St)",
-      "source": "openData",
-      "sourceId": "nyc-dof-derived",
-      "confidence": 65,
-      "lastConfirmedAt": "2025-12-17T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
