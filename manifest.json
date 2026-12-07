@@ -22,11 +22,11 @@
       "updatedAt": "2026-11-16"
     },
     "CA": {
-      "version": 11,
-      "hash": "e73cf29eb5bad01b2eb0aba3d3384d4f59cd944c810bfe8109a8ce0acf6bd17f",
-      "file": "packs/ca.v11.json",
+      "version": 12,
+      "hash": "3489094cc8559bdfc33c7399bb353cb90e80eaeb14c7fa859ed5a5237f734fa1",
+      "file": "packs/ca.v12.json",
       "cameraCount": 817,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "CO": {
       "version": 6,
@@ -57,11 +57,11 @@
       "updatedAt": "2026-09-27"
     },
     "KR": {
-      "version": 3,
-      "hash": "f57abc6592d553d326b04631b790e4f82106ffc471a07e0e1509bd5efd31af16",
-      "file": "packs/kr.v3.json",
-      "cameraCount": 26387,
-      "updatedAt": "2026-11-02"
+      "version": 4,
+      "hash": "0bba9cdc79dceb7cbee6bc08c64e4e4e681c9d749d7c20dec2787724bfdc4499",
+      "file": "packs/kr.v4.json",
+      "cameraCount": 26400,
+      "updatedAt": "2026-12-07"
     },
     "LU": {
       "version": 1,
@@ -71,32 +71,32 @@
       "updatedAt": "2026-09-27"
     },
     "NO": {
-      "version": 7,
-      "hash": "c2540630b4a0965c065b088291e9b9c8a937ed29b46a2dfce8e649bff65bc313",
-      "file": "packs/no.v7.json",
-      "cameraCount": 444,
-      "updatedAt": "2026-11-16"
+      "version": 8,
+      "hash": "f392a4a45f1b7ea93616098403f2e6bf85afb134fe5af6d01e9c2ec9419f7344",
+      "file": "packs/no.v8.json",
+      "cameraCount": 443,
+      "updatedAt": "2026-12-07"
     },
     "SE": {
-      "version": 7,
-      "hash": "fe31e2cb8c1755515a74531ce359f580b56a574def3f4914cfa5688da527db6c",
-      "file": "packs/se.v7.json",
+      "version": 8,
+      "hash": "c9026350ef74880ec14d039e73ea6c38747e30a81fe7600fcc05cbf2dd9d1b35",
+      "file": "packs/se.v8.json",
       "cameraCount": 2826,
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-07"
     },
     "SG": {
-      "version": 2,
-      "hash": "d906700b68a51323aa9ccd9f80cd873267a0010f0a8eb1cdf5f0d9fda7766362",
-      "file": "packs/sg.v2.json",
+      "version": 3,
+      "hash": "ce78f26e0f130ea00a6d1f7a0aa2f1981f9846edd942ca038e34ea636559f73e",
+      "file": "packs/sg.v3.json",
       "cameraCount": 293,
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-07"
     },
     "TW": {
-      "version": 11,
-      "hash": "df91764c4a16417ee07435f7bd25f42c7c86557a9f985114b2420c777cb031a8",
-      "file": "packs/tw.v11.json",
+      "version": 12,
+      "hash": "0dd9f9070554bb797073ac8e885996dd7a5cb21de7ce5efe162d9821522f1369",
+      "file": "packs/tw.v12.json",
       "cameraCount": 1905,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "US-CA": {
       "version": 4,
@@ -106,11 +106,11 @@
       "updatedAt": "2026-11-23"
     },
     "US-DC": {
-      "version": 12,
-      "hash": "12ac4ff67dc4c835a496e52ec2e9a19cce78a0555041cc94461ab5ba6348b924",
-      "file": "packs/us-dc.v12.json",
-      "cameraCount": 288,
-      "updatedAt": "2026-11-30"
+      "version": 13,
+      "hash": "24e6fa04885b3c2de587da78956480c397e4f60ff80ad7f5ea1a8c43888f4595",
+      "file": "packs/us-dc.v13.json",
+      "cameraCount": 282,
+      "updatedAt": "2026-12-07"
     },
     "US-DE": {
       "version": 1,
@@ -155,18 +155,18 @@
       "updatedAt": "2026-11-30"
     },
     "US-VA": {
-      "version": 12,
-      "hash": "0a0ad43fd5417d4424c47018aa99f28dffb8755a347ebb161517f3a4dec9ed9c",
-      "file": "packs/us-va.v12.json",
+      "version": 13,
+      "hash": "d62158d9018cab55e1580032ed2d3b0c0119832a608fecacbf1237c5ec71815c",
+      "file": "packs/us-va.v13.json",
       "cameraCount": 35,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     },
     "US-WA": {
-      "version": 11,
-      "hash": "b83993df2f1f12c65f521f7516c9f683eef358a6f8bbcd997b91643bf147ec29",
-      "file": "packs/us-wa.v11.json",
+      "version": 12,
+      "hash": "1db34e70b3622f2c7000c1c0d0951eaa60c13d5dea674705e974398d46bb080c",
+      "file": "packs/us-wa.v12.json",
       "cameraCount": 127,
-      "updatedAt": "2026-11-30"
+      "updatedAt": "2026-12-07"
     }
   }
 }
