@@ -1,7 +1,7 @@
 {
   "region": "US-NY",
-  "version": 8,
-  "generatedAt": "2026-11-30T13:44:24Z",
+  "version": 9,
+  "generatedAt": "2026-12-14T19:21:22Z",
   "unit": "mph",
   "cameras": [
     {
@@ -21589,22 +21589,6 @@
       "active": true
     },
     {
-      "id": "us-ny-nyc-dof-derived-sz0018226sb",
-      "type": "schoolZone",
-      "lat": 40.645302,
-      "lon": -73.958037,
-      "heading": 180,
-      "postedLimit": null,
-      "roadName": "Flatbush Ave & Duryea Pl",
-      "source": "openData",
-      "sourceId": "nyc-dof-derived",
-      "confidence": 65,
-      "lastConfirmedAt": "2026-07-24T00:00:00Z",
-      "confirmCount": 0,
-      "denyCount": 0,
-      "active": true
-    },
-    {
       "id": "us-ny-nyc-dof-derived-sz0018302sb",
       "type": "schoolZone",
       "lat": 40.644774,
@@ -40725,22 +40709,6 @@
       "active": true
     },
     {
-      "id": "us-ny-nyc-dof-derived-sz0051067sb",
-      "type": "schoolZone",
-      "lat": 40.74418,
-      "lon": -73.851897,
-      "heading": 180,
-      "postedLimit": null,
-      "roadName": "111th St & 52nd Ave",
-      "source": "openData",
-      "sourceId": "nyc-dof-derived",
-      "confidence": 65,
-      "lastConfirmedAt": "2026-10-05T00:00:00Z",
-      "confirmCount": 0,
-      "denyCount": 0,
-      "active": true
-    },
-    {
       "id": "us-ny-nyc-dof-derived-sz0051479sb",
       "type": "schoolZone",
       "lat": 40.761048,
@@ -41232,22 +41200,6 @@
       "sourceId": "nyc-dof-derived",
       "confidence": 65,
       "lastConfirmedAt": "2026-10-27T00:00:00Z",
-      "confirmCount": 0,
-      "denyCount": 0,
-      "active": true
-    },
-    {
-      "id": "us-ny-nyc-dof-derived-sz0052366eb",
-      "type": "schoolZone",
-      "lat": 40.82717,
-      "lon": -73.870115,
-      "heading": 90,
-      "postedLimit": null,
-      "roadName": "Watson Ave & Croes Ave",
-      "source": "openData",
-      "sourceId": "nyc-dof-derived",
-      "confidence": 65,
-      "lastConfirmedAt": "2026-01-21T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
@@ -44533,22 +44485,6 @@
       "active": true
     },
     {
-      "id": "us-ny-nyc-dof-derived-sz0056951nb",
-      "type": "schoolZone",
-      "lat": 40.816864,
-      "lon": -73.816004,
-      "heading": 0,
-      "postedLimit": null,
-      "roadName": "E Tremont Ave & Milton Pl",
-      "source": "openData",
-      "sourceId": "nyc-dof-derived",
-      "confidence": 65,
-      "lastConfirmedAt": "2026-01-22T00:00:00Z",
-      "confirmCount": 0,
-      "denyCount": 0,
-      "active": true
-    },
-    {
       "id": "us-ny-nyc-dof-derived-sz0056958nb",
       "type": "schoolZone",
       "lat": 40.817594,
@@ -45712,22 +45648,6 @@
       "sourceId": "nyc-dof-derived",
       "confidence": 65,
       "lastConfirmedAt": "2026-10-27T00:00:00Z",
-      "confirmCount": 0,
-      "denyCount": 0,
-      "active": true
-    },
-    {
-      "id": "us-ny-nyc-dof-derived-sz0059486wb",
-      "type": "schoolZone",
-      "lat": 40.762501,
-      "lon": -73.782522,
-      "heading": 270,
-      "postedLimit": null,
-      "roadName": "39th Ave & 203rd St",
-      "source": "openData",
-      "sourceId": "nyc-dof-derived",
-      "confidence": 65,
-      "lastConfirmedAt": "2026-01-15T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true
