@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "regions": [
     {
       "code": "US-NY",
@@ -7,10 +7,10 @@
       "countryCode": "US",
       "countryName": "United States",
       "status": "full",
-      "cameraCount": 3004,
-      "updatedAt": "2026-12-14",
-      "packURL": "packs/us-ny.v9.json",
-      "packVersion": 9,
+      "cameraCount": 3042,
+      "updatedAt": "2026-12-21",
+      "packURL": "packs/us-ny.v10.json",
+      "packVersion": 10,
       "coverageNote": "NYC school zones & red lights (located from city ticket data)"
     },
     {
@@ -32,9 +32,9 @@
       "countryName": "United States",
       "status": "full",
       "cameraCount": 282,
-      "updatedAt": "2026-12-14",
-      "packURL": "packs/us-dc.v14.json",
-      "packVersion": 14,
+      "updatedAt": "2026-12-21",
+      "packURL": "packs/us-dc.v15.json",
+      "packVersion": 15,
       "coverageNote": "Washington, DC"
     },
     {
@@ -200,9 +200,9 @@
       "countryName": "United States",
       "status": "full",
       "cameraCount": 35,
-      "updatedAt": "2026-12-14",
-      "packURL": "packs/us-va.v14.json",
-      "packVersion": 14,
+      "updatedAt": "2026-12-21",
+      "packURL": "packs/us-va.v15.json",
+      "packVersion": 15,
       "coverageNote": "Arlington County"
     },
     {
@@ -212,9 +212,9 @@
       "countryName": "United States",
       "status": "full",
       "cameraCount": 127,
-      "updatedAt": "2026-12-14",
-      "packURL": "packs/us-wa.v13.json",
-      "packVersion": 13,
+      "updatedAt": "2026-12-21",
+      "packURL": "packs/us-wa.v14.json",
+      "packVersion": 14,
       "coverageNote": "Seattle, Tacoma, Bellevue"
     },
     {
@@ -296,9 +296,9 @@
       "countryName": "Canada",
       "status": "full",
       "cameraCount": 817,
-      "updatedAt": "2026-12-14",
-      "packURL": "packs/ca.v13.json",
-      "packVersion": 13,
+      "updatedAt": "2026-12-21",
+      "packURL": "packs/ca.v14.json",
+      "packVersion": 14,
       "coverageNote": "Québec, Toronto, Ottawa, York Region, Hamilton, Peel Region, Kingston, Edmonton, Calgary"
     },
     {
@@ -323,10 +323,10 @@
       "countryCode": "AU",
       "countryName": "Australia",
       "status": "full",
-      "cameraCount": 1460,
-      "updatedAt": "2026-11-02",
-      "packURL": "packs/au.v2.json",
-      "packVersion": 2,
+      "cameraCount": 1463,
+      "updatedAt": "2026-12-21",
+      "packURL": "packs/au.v3.json",
+      "packVersion": 3,
       "coverageNote": "Australian Capital Territory, New South Wales"
     },
     {
@@ -452,9 +452,9 @@
       "countryName": "Sweden",
       "status": "full",
       "cameraCount": 2826,
-      "updatedAt": "2026-12-14",
-      "packURL": "packs/se.v9.json",
-      "packVersion": 9,
+      "updatedAt": "2026-12-21",
+      "packURL": "packs/se.v10.json",
+      "packVersion": 10,
       "coverageNote": "Sweden (Trafikverket)"
     },
     {
@@ -464,9 +464,9 @@
       "countryName": "Norway",
       "status": "full",
       "cameraCount": 443,
-      "updatedAt": "2026-12-07",
-      "packURL": "packs/no.v8.json",
-      "packVersion": 8,
+      "updatedAt": "2026-12-21",
+      "packURL": "packs/no.v9.json",
+      "packVersion": 9,
       "coverageNote": "Norway (national road database NVDB)"
     },
     {
@@ -616,9 +616,9 @@
       "countryName": "Singapore",
       "status": "full",
       "cameraCount": 293,
-      "updatedAt": "2026-12-07",
-      "packURL": "packs/sg.v3.json",
-      "packVersion": 3,
+      "updatedAt": "2026-12-21",
+      "packURL": "packs/sg.v4.json",
+      "packVersion": 4,
       "coverageNote": "Singapore"
     },
     {
@@ -646,9 +646,9 @@
       "countryName": "Taiwan",
       "status": "full",
       "cameraCount": 1905,
-      "updatedAt": "2026-12-14",
-      "packURL": "packs/tw.v13.json",
-      "packVersion": 13,
+      "updatedAt": "2026-12-21",
+      "packURL": "packs/tw.v14.json",
+      "packVersion": 14,
       "coverageNote": "Taiwan (National Police Agency, nationwide), New Taipei"
     },
     {
@@ -772,7 +772,7 @@
       "license": "CC BY 4.0",
       "attribution": "Automated Safety Cameras © District Department of Transportation, Government of the District of Columbia, licensed under CC BY 4.0.",
       "landingURL": "https://opendata.dc.gov/datasets/DCGIS::automated-safety-cameras",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-20",
       "cameraCount": 282
     },
     {
@@ -904,7 +904,7 @@
       "license": "© Arlington County, Virginia",
       "attribution": "Photo speed camera locations © Arlington County, Virginia, Department of Environmental Services.",
       "landingURL": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_DES_Signal_PhotoSpeed_Cameras_pnt/FeatureServer/0",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-21",
       "cameraCount": 35
     },
     {
@@ -915,7 +915,7 @@
       "license": "Not specified",
       "attribution": "Automated enforcement locations: City of Tacoma.",
       "landingURL": "https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/AutomatedEnforcementLocations_Tacoma/FeatureServer/0",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-20",
       "cameraCount": 22
     },
     {
@@ -948,8 +948,8 @@
       "license": "NYC Open Data Terms of Use",
       "attribution": "Derived from NYC Department of Finance parking & camera violation data, NYC Open Data.",
       "landingURL": "https://data.cityofnewyork.us/City-Government/Parking-Violations-Issued-Fiscal-Year-2027/pvqr-7yc4",
-      "updatedAt": "2026-10-27",
-      "cameraCount": 3004
+      "updatedAt": "2026-11-25",
+      "cameraCount": 3042
     },
     {
       "id": "qc-mtmd",
@@ -970,7 +970,7 @@
       "license": "Open Government Licence – Toronto",
       "attribution": "Contains information licensed under the Open Government Licence – Toronto.",
       "landingURL": "https://open.toronto.ca/dataset/red-light-cameras/",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-19",
       "cameraCount": 295
     },
     {
@@ -1003,7 +1003,7 @@
       "license": "City of Hamilton Open Data Licence",
       "attribution": "Red light camera locations: City of Hamilton, City of Hamilton Open Data Licence.",
       "landingURL": "https://open.hamilton.ca/datasets/d880b4ad9b5c4e44b073d6d007e4df68",
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-19",
       "cameraCount": 51
     },
     {
@@ -1036,7 +1036,7 @@
       "license": "Open Government Licence – Edmonton",
       "attribution": "Intersection safety device locations: City of Edmonton, Open Government Licence – Edmonton.",
       "landingURL": "https://data.edmonton.ca/d/7fnd-72gr",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-21",
       "cameraCount": 69
     },
     {
@@ -1135,7 +1135,7 @@
       "license": "NLOD",
       "attribution": "Inneholder data under NLOD tilgjengeliggjort av Statens vegvesen",
       "landingURL": "https://datakatalogen.atlas.vegvesen.no/#/162-ATK-punkt",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-17",
       "cameraCount": 443
     },
     {
@@ -1146,7 +1146,7 @@
       "license": "CC0",
       "attribution": "Traffic safety camera locations: Trafikverket (CC0).",
       "landingURL": "https://www.trafikverket.se/e-tjanster/trafikverkets-oppna-api-for-trafikinformation/",
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-19",
       "cameraCount": 2826
     },
     {
@@ -1201,7 +1201,7 @@
       "license": "Singapore Open Data Licence v1.0",
       "attribution": "Contains information from Singapore Police Force Fixed Speed Cameras from data.gov.sg which is made available under the terms of the Singapore Open Data Licence version 1.0.",
       "landingURL": "https://data.gov.sg/datasets/d_5fdeb9dccf757dbdf698240fed29f441/view",
-      "updatedAt": "2025-11-13",
+      "updatedAt": "2016-12-30",
       "cameraCount": 11
     },
     {
@@ -1212,7 +1212,7 @@
       "license": "Singapore Open Data Licence v1.0",
       "attribution": "Contains information from Singapore Police Force Red Light Cameras from data.gov.sg which is made available under the terms of the Singapore Open Data Licence version 1.0.",
       "landingURL": "https://data.gov.sg/datasets/d_5f140c79c9dbee0bbb07c753afd788d8/view",
-      "updatedAt": "2025-11-13",
+      "updatedAt": "2017-02-08",
       "cameraCount": 0
     },
     {
@@ -1223,7 +1223,7 @@
       "license": "Singapore Open Data Licence v1.0",
       "attribution": "Contains information from Singapore Police Force Digital Traffic Red Light Cameras from data.gov.sg which is made available under the terms of the Singapore Open Data Licence version 1.0.",
       "landingURL": "https://data.gov.sg/datasets/d_0b7ddc0979dfc183e8b0e056878b14af/view",
-      "updatedAt": "2025-12-02",
+      "updatedAt": "2016-12-30",
       "cameraCount": 235
     },
     {
@@ -1256,7 +1256,7 @@
       "license": "Open Government Data License, version 1.0 (Taiwan)",
       "attribution": "測速執法設置點: National Police Agency, Ministry of the Interior, Open Government Data License, version 1.0.",
       "landingURL": "https://data.gov.tw/dataset/7320",
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-21",
       "cameraCount": 1885
     },
     {
@@ -1289,8 +1289,8 @@
       "license": "CC BY 4.0",
       "attribution": "Traffic speed camera locations © Access Canberra, ACT Government, licensed under CC BY 4.0.",
       "landingURL": "https://www.data.act.gov.au/d/426s-vdu4",
-      "updatedAt": "2026-10-28",
-      "cameraCount": 1125
+      "updatedAt": "2026-12-20",
+      "cameraCount": 1128
     },
     {
       "id": "au-nsw-fixed",

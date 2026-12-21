@@ -1,12 +1,12 @@
 # REPORT — Speedwise data pipeline
 
-Lần chạy: 2026-12-14 (UTC). Sinh tự động bởi `build_packs.py` — đừng sửa phần trên dòng đánh dấu.
+Lần chạy: 2026-12-21 (UTC). Sinh tự động bởi `build_packs.py` — đừng sửa phần trên dòng đánh dấu.
 
 ## Nguồn
 
 | Nguồn | Vùng | Tier | Tải | Ngày dataset | Dòng | Camera | Vào pack | Bị loại (lý do) |
 |---|---|---|---|---|---:|---:|---:|---|
-| `dc-ddot-ase` | US-DC | A | OK | 2026-12-14 | 335 | 283 | 282 | loại không dùng: Stop Sign: 38; loại không dùng: Truck Restriction: 13; gộp trùng ≤ 30 m: 1; trùng id trong nguồn: 1 |
+| `dc-ddot-ase` | US-DC | A | OK | 2026-12-20 | 335 | 283 | 282 | loại không dùng: Stop Sign: 38; loại không dùng: Truck Restriction: 13; gộp trùng ≤ 30 m: 1; trùng id trong nguồn: 1 |
 | `chi-speed` | US-IL | A | OK | 2026-11-06 | 209 | 326 | 326 | — |
 | `chi-redlight` | US-IL | A | OK | 2026-11-26 | 300 | 300 | 299 | gộp trùng ≤ 30 m: 1 |
 | `moco-speed` | US-MD | A | OK | 2026-10-01 | 785 | 151 | 148 | kỳ cũ hơn quarter_name: 559; toạ độ bằng 0: 54; thiếu toạ độ: 21; gộp trùng ≤ 30 m: 3 |
@@ -18,42 +18,43 @@ Lần chạy: 2026-12-14 (UTC). Sinh tự động bởi `build_packs.py` — đ�
 | `bal-redlight` | US-MD | B | OK | 2025-05-07 | 180 | 180 | 180 | — |
 | `bal-speed-fixed` | US-MD | B | OK | 2026-02-17 | 21 | 21 | 21 | — |
 | `bal-speed-portable` | US-MD | B | OK | 2026-05-28 | 128 | 128 | 128 | — |
-| `arl-speed` | US-VA | B | OK | 2026-12-14 | 46 | 35 | 35 | không hoạt động: Active=No: 2; lọc Retired=1745899200000: 2; lọc Retired=1747281600000: 2; lọc Retired=1757908800000: 2; lọc Retired=1742443200000: 1; lọc Retired=1756094400000: 1; lọc Retired=1757649600000: 1 |
-| `tac-ae` | US-WA | B | OK | 2026-12-14 | 23 | 22 | 22 | trùng id trong nguồn: 1 |
+| `arl-speed` | US-VA | B | OK | 2026-12-21 | 46 | 35 | 35 | không hoạt động: Active=No: 2; lọc Retired=1745899200000: 2; lọc Retired=1747281600000: 2; lọc Retired=1757908800000: 2; lọc Retired=1742443200000: 1; lọc Retired=1756094400000: 1; lọc Retired=1757649600000: 1 |
+| `tac-ae` | US-WA | B | OK | 2026-12-20 | 23 | 22 | 22 | trùng id trong nguồn: 1 |
 | `bel-speed` | US-WA | B | OK | 2026-09-28 | 14 | 8 | 5 | không hoạt động: OperationalStatus=Planned: 6; gộp trùng ≤ 30 m: 3 |
 | `de-redlight` | US-DE | B | OK | — | 60 | 60 | 60 | — |
-| `nyc-dof-derived` | US-NY | A-derived | OK | 2026-10-27 | 3004 | 3004 | 3004 | — |
+| `nyc-dof-derived` | US-NY | A-derived | OK | 2026-11-25 | 3042 | 3042 | 3042 | — |
 | `qc-mtmd` | CA | A | OK | 2026-09-10 | 160 | 160 | 160 | — |
-| `tor-rlc` | CA | A | OK | 2026-12-11 | 301 | 301 | 295 | gộp trùng ≤ 30 m: 6 |
+| `tor-rlc` | CA | A | OK | 2026-12-19 | 301 | 301 | 295 | gộp trùng ≤ 30 m: 6 |
 | `ott-rlc` | CA | A | OK | 2026-08-12 | 88 | 86 | 86 | thiếu toạ độ: 2 |
 | `york-rlc` | CA | A | OK | 2025-08-01 | 55 | 55 | 55 | — |
-| `ham-rlc` | CA | A | OK | 2026-12-12 | 51 | 51 | 51 | — |
+| `ham-rlc` | CA | A | OK | 2026-12-19 | 51 | 51 | 51 | — |
 | `peel-rlc` | CA | A | OK | 2026-03-05 | 37 | 37 | 37 | — |
 | `king-rlc` | CA | A | OK | 2025-01-09 | 7 | 7 | 7 | — |
-| `edm-isd` | CA | A | OK | 2026-12-14 | 69 | 69 | 69 | — |
+| `edm-isd` | CA | A | OK | 2026-12-21 | 69 | 69 | 69 | — |
 | `cal-isc` | CA | A | OK | 2026-12-01 | 57 | 57 | 57 | — |
 | `ia-ate` | US-IA | B | OK | — | 348 | 156 | 156 | lọc approvalstatus=2-Denied: 192 |
 | `caba-fijas` | AR | A | OK | — | 319 | 0 | 0 | loại không dùng: None: 319 |
-| `antt-radares` | BR | A | OK | 2026-12-08 | 1254 | 1140 | 1099 | trùng id trong nguồn: 114; gộp trùng ≤ 30 m: 41 |
-| `bh-fiscalizacao` | BR | A | LỖI: RuntimeError: The read operation timed out — giữ 225 camera từ pack cũ | 2026-11-15 | — | — | 225 | — |
+| `antt-radares` | BR | A | LỖI: RuntimeError: Expecting value: line 1 column 1 (char 0) — giữ 1099 camera từ pack cũ | 2026-12-08 | — | — | 1099 | — |
+| `bh-fiscalizacao` | BR | A | LỖI: BadStatusLine: HTTP/1.0 5033 Service Unavailable
+ — giữ 225 camera từ pack cũ | 2026-11-15 | — | — | 225 | — |
 | `bog-salvavidas` | CO | A | OK | 2026-08-24 | 128 | 44 | 40 | lọc ESTADO_PUNTO=Desmontada - novedad: 53; loại không dùng: C14, C32: 23; lọc ESTADO_PUNTO=None: 8; gộp trùng ≤ 30 m: 4 |
 | `es-dgt-radares` | ES | A | LỖI: RuntimeError: HTTP Error 502: Bad Gateway — giữ 722 camera từ pack cũ | 2025-12-18 | — | — | 722 | — |
 | `es-cat-radars` | ES | A | OK | — | 247 | 230 | 230 | thiếu toạ độ: 16; toạ độ ngoài khung bang: 1 |
-| `no-nvdb-atk` | NO | A | OK | 2026-12-01 | 465 | 465 | 443 | gộp trùng ≤ 30 m: 22 |
-| `se-trv-atk` | SE | A | OK | 2026-12-13 | 2826 | 2826 | 2826 | — |
+| `no-nvdb-atk` | NO | A | OK | 2026-12-17 | 465 | 465 | 443 | gộp trùng ≤ 30 m: 22 |
+| `se-trv-atk` | SE | A | OK | 2026-12-19 | 2826 | 2826 | 2826 | — |
 | `be-bxl-speedcameras` | BE | A | OK | — | 140 | 140 | 137 | gộp trùng ≤ 30 m: 3 |
-| `lu-geoportail-radars` | LU | A | OK | 2024-10-24 | 45 | 45 | 45 | — |
+| `lu-geoportail-radars` | LU | A | LỖI: RuntimeError: The read operation timed out — giữ 45 camera từ pack cũ | 2024-10-24 | — | — | 45 | — |
 | `de-ka-blitzer` | DE | A | OK | 2026-11-12 | 37 | 37 | 33 | gộp trùng ≤ 30 m: 4 |
 | `sg-spf-speed` | SG | A | OK | 2024-06-06 | 91 | 91 | 47 | gộp trùng ≤ 30 m: 44 |
-| `sg-spf-fixed` | SG | A | OK | 2025-11-13 | 20 | 20 | 11 | gộp trùng ≤ 30 m: 9 |
-| `sg-spf-redlight` | SG | A | OK | 2025-11-13 | 240 | 240 | 0 | gộp trùng ≤ 30 m: 240 |
-| `sg-spf-dtrls` | SG | A | OK | 2025-12-02 | 240 | 240 | 235 | gộp trùng ≤ 30 m: 5 |
+| `sg-spf-fixed` | SG | A | OK | 2016-12-30 | 20 | 20 | 11 | gộp trùng ≤ 30 m: 9 |
+| `sg-spf-redlight` | SG | A | OK | 2017-02-08 | 240 | 240 | 0 | gộp trùng ≤ 30 m: 240 |
+| `sg-spf-dtrls` | SG | A | OK | 2016-12-30 | 240 | 240 | 235 | gộp trùng ≤ 30 m: 5 |
 | `hk-td-rlc` | HK | A | OK | 2026-06-26 | 230 | 230 | 222 | gộp trùng ≤ 30 m: 8 |
 | `hk-td-sec` | HK | A | OK | 2026-06-16 | 164 | 164 | 164 | — |
-| `tw-npa-speed` | TW | A | OK | 2026-12-14 | 1896 | 1890 | 1885 | gộp trùng ≤ 30 m: 5; trùng id trong nguồn: 4; lọc CityName=設置縣市: 1; toạ độ ngoài khung bang: 1 |
+| `tw-npa-speed` | TW | A | OK | 2026-12-21 | 1896 | 1890 | 1885 | gộp trùng ≤ 30 m: 5; trùng id trong nguồn: 4; lọc CityName=設置縣市: 1; toạ độ ngoài khung bang: 1 |
 | `tw-ntpc-fixed` | TW | A | OK | — | 171 | 171 | 1 | gộp trùng ≤ 30 m: 170 |
 | `tw-ntpc-section` | TW | A | OK | 2026-08-11 | 50 | 50 | 19 | gộp trùng ≤ 30 m: 31 |
-| `au-act-cameras` | AU | A | OK | 2026-10-28 | 1286 | 1204 | 1125 | gộp trùng ≤ 30 m: 79; trùng id trong nguồn: 52; loại không dùng: None: 3; lọc decommissioned_camera_date=2020-01-23T00:00:00.000: 3; lọc decommissioned_camera_date=2002-06-17T00:00:00.000: 2; lọc decommissioned_camera_date=2007-01-17T00:00:00.000: 2; lọc decommissioned_camera_date=2008-04-23T00:00:00.000: 2; lọc decommissioned_camera_date=2008-08-29T00:00:00.000: 2; lọc decommissioned_camera_date=2009-05-13T00:00:00.000: 2; lọc decommissioned_camera_date=2016-03-01T00:00:00.000: 2; lọc decommissioned_camera_date=2016-11-01T00:00:00.000: 2; lọc decommissioned_camera_date=2017-06-01T00:00:00.000: 2; lọc decommissioned_camera_date=2022-04-03T00:00:00.000: 2; lọc decommissioned_camera_date=2024-10-22T00:00:00.000: 2; lọc decommissioned_camera_date=2001-04-24T00:00:00.000: 1; lọc decommissioned_camera_date=2017-08-01T00:00:00.000: 1; thiếu toạ độ: 1; toạ độ ngoài khung bang: 1 |
+| `au-act-cameras` | AU | A | OK | 2026-12-20 | 1291 | 1208 | 1128 | gộp trùng ≤ 30 m: 80; trùng id trong nguồn: 53; loại không dùng: None: 3; lọc decommissioned_camera_date=2020-01-23T00:00:00.000: 3; lọc decommissioned_camera_date=2002-06-17T00:00:00.000: 2; lọc decommissioned_camera_date=2007-01-17T00:00:00.000: 2; lọc decommissioned_camera_date=2008-04-23T00:00:00.000: 2; lọc decommissioned_camera_date=2008-08-29T00:00:00.000: 2; lọc decommissioned_camera_date=2009-05-13T00:00:00.000: 2; lọc decommissioned_camera_date=2016-03-01T00:00:00.000: 2; lọc decommissioned_camera_date=2016-11-01T00:00:00.000: 2; lọc decommissioned_camera_date=2017-06-01T00:00:00.000: 2; lọc decommissioned_camera_date=2022-04-03T00:00:00.000: 2; lọc decommissioned_camera_date=2024-10-22T00:00:00.000: 2; lọc decommissioned_camera_date=2001-04-24T00:00:00.000: 1; lọc decommissioned_camera_date=2017-08-01T00:00:00.000: 1; thiếu toạ độ: 1; toạ độ ngoài khung bang: 1 |
 | `au-nsw-fixed` | AU | A | OK | 2021-05-27 | 67 | 67 | 66 | gộp trùng ≤ 30 m: 1 |
 | `au-nsw-school` | AU | A | OK | 2021-05-27 | 59 | 59 | 49 | gộp trùng ≤ 30 m: 10 |
 | `au-nsw-redlight` | AU | A | OK | 2021-05-27 | 221 | 221 | 220 | gộp trùng ≤ 30 m: 1 |
@@ -63,32 +64,32 @@ Lần chạy: 2026-12-14 (UTC). Sinh tự động bởi `build_packs.py` — đ�
 
 | Vùng | Pack | Đơn vị | KB | Version | Camera | speed | redLight | schoolZone | combined | mobile |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| AU | `packs/au.v2.json` | kmh | 636 | 2 | 1460 | 79 | 0 | 49 | 233 | 1099 |
+| AU | `packs/au.v3.json` | kmh | 638 | 3 | 1463 | 79 | 0 | 49 | 233 | 1102 |
 | BE | `packs/be.v3.json` | kmh | 57 | 3 | 137 | 137 | 0 | 0 | 0 | 0 |
 | BR | `packs/br.v6.json` | kmh | 667 | 6 | 1324 | 1210 | 114 | 0 | 0 | 0 |
-| CA | `packs/ca.v13.json` | kmh | 346 | 13 | 817 | 11 | 666 | 0 | 10 | 130 |
+| CA | `packs/ca.v14.json` | kmh | 346 | 14 | 817 | 11 | 666 | 0 | 10 | 130 |
 | CO | `packs/co.v6.json` | kmh | 17 | 6 | 40 | 36 | 0 | 0 | 4 | 0 |
 | DE | `packs/de.v2.json` | kmh | 14 | 2 | 33 | 33 | 0 | 0 | 0 | 0 |
 | ES | `packs/es.v1.json` | kmh | 395 | 1 | 952 | 952 | 0 | 0 | 0 | 0 |
 | HK | `packs/hk.v1.json` | kmh | 162 | 1 | 386 | 164 | 222 | 0 | 0 | 0 |
 | KR | `packs/kr.v4.json` | kmh | 8090 | 4 | 26400 | 9745 | 16348 | 0 | 307 | 0 |
 | LU | `packs/lu.v1.json` | kmh | 20 | 1 | 45 | 45 | 0 | 0 | 0 | 0 |
-| NO | `packs/no.v8.json` | kmh | 185 | 8 | 443 | 443 | 0 | 0 | 0 | 0 |
-| SE | `packs/se.v9.json` | kmh | 1160 | 9 | 2826 | 2826 | 0 | 0 | 0 | 0 |
-| SG | `packs/sg.v3.json` | kmh | 131 | 3 | 293 | 23 | 235 | 0 | 0 | 35 |
-| TW | `packs/tw.v13.json` | kmh | 803 | 13 | 1905 | 1905 | 0 | 0 | 0 | 0 |
+| NO | `packs/no.v9.json` | kmh | 185 | 9 | 443 | 443 | 0 | 0 | 0 | 0 |
+| SE | `packs/se.v10.json` | kmh | 1160 | 10 | 2826 | 2826 | 0 | 0 | 0 | 0 |
+| SG | `packs/sg.v4.json` | kmh | 131 | 4 | 293 | 23 | 235 | 0 | 0 | 35 |
+| TW | `packs/tw.v14.json` | kmh | 803 | 14 | 1905 | 1905 | 0 | 0 | 0 | 0 |
 | US-CA | `packs/us-ca.v4.json` | mph | 30 | 4 | 74 | 56 | 18 | 0 | 0 | 0 |
-| US-DC | `packs/us-dc.v14.json` | mph | 116 | 14 | 282 | 218 | 64 | 0 | 0 | 0 |
+| US-DC | `packs/us-dc.v15.json` | mph | 116 | 15 | 282 | 218 | 64 | 0 | 0 | 0 |
 | US-DE | `packs/us-de.v1.json` | mph | 24 | 1 | 60 | 0 | 60 | 0 | 0 | 0 |
 | US-IA | `packs/us-ia.v1.json` | mph | 64 | 1 | 156 | 13 | 0 | 0 | 0 | 143 |
 | US-IL | `packs/us-il.v4.json` | mph | 256 | 4 | 625 | 326 | 299 | 0 | 0 | 0 |
 | US-LA | `packs/us-la.v1.json` | mph | 16 | 1 | 38 | 2 | 6 | 30 | 0 | 0 |
 | US-MD | `packs/us-md.v2.json` | mph | 215 | 2 | 515 | 148 | 218 | 149 | 0 | 0 |
-| US-NY | `packs/us-ny.v9.json` | mph | 1288 | 9 | 3004 | 0 | 789 | 2215 | 0 | 0 |
-| US-VA | `packs/us-va.v14.json` | mph | 15 | 14 | 35 | 0 | 0 | 35 | 0 | 0 |
-| US-WA | `packs/us-wa.v13.json` | mph | 52 | 13 | 127 | 14 | 39 | 74 | 0 | 0 |
+| US-NY | `packs/us-ny.v10.json` | mph | 1304 | 10 | 3042 | 0 | 797 | 2245 | 0 | 0 |
+| US-VA | `packs/us-va.v15.json` | mph | 15 | 15 | 35 | 0 | 0 | 35 | 0 | 0 |
+| US-WA | `packs/us-wa.v14.json` | mph | 52 | 14 | 127 | 14 | 39 | 74 | 0 | 0 |
 
-**Tổng: 41977 camera ở 24 vùng.**
+**Tổng: 42018 camera ở 24 vùng.**
 
 ## Vehicle-specific limits
 
@@ -102,21 +103,21 @@ Không có limit theo loại xe (51 nguồn): `dc-ddot-ase`, `chi-speed`, `chi-r
 
 ## NYC — vị trí suy từ vé phạt DOF (`nyc-dof-derived`)
 
-- Dataset: `9mwx-gamw`, `pvqr-7yc4` · cửa sổ 2025-12-14 → 2026-12-14 · 4,107,805 vé camera
-- Địa điểm (chuỗi địa chỉ trên vé) ≥ 20 vé: **3277** (bỏ 121 địa điểm ít vé hơn)
-- Geocode OK: **3009 / 3277 (91.8 %)** · gọi Geoclient 0 lần, lấy từ cache 3508 lần
-- Bị loại: geocode không ra giao lộ: 259; địa chỉ không đọc được: 7; không có borough (violation_county=None): 2
-- Camera sau khi gộp cùng loại + giao lộ + hướng: **3004**
+- Dataset: `9mwx-gamw`, `pvqr-7yc4` · cửa sổ 2025-12-21 → 2026-12-21 · 4,441,372 vé camera
+- Địa điểm (chuỗi địa chỉ trên vé) ≥ 20 vé: **3319** (bỏ 132 địa điểm ít vé hơn)
+- Geocode OK: **3048 / 3319 (91.8 %)** · gọi Geoclient 23 lần, lấy từ cache 3530 lần
+- Bị loại: geocode không ra giao lộ: 262; địa chỉ không đọc được: 7; không có borough (violation_county=None): 2
+- Camera sau khi gộp cùng loại + giao lộ + hướng: **3042**
 
 Mẫu 5 vị trí nhiều vé nhất (mở Apple Maps để kiểm):
 
 | Loại | Địa điểm | Hướng | Borough | Vé | Apple Maps |
 |---|---|---|---|---:|---|
-| schoolZone | CROSS BAY BLVD @ SHAD CREEK RD | SB | Queens | 49205 | [40.608645, -73.819186](https://maps.apple.com/?ll=40.608645,-73.819186&z=18) |
-| schoolZone | N CONDUIT AVE @ 88TH ST | WB | Queens | 41100 | [40.670780, -73.847871](https://maps.apple.com/?ll=40.670780,-73.847871&z=18) |
-| schoolZone | N CONDUIT AVE @ 127TH ST | WB | Queens | 32894 | [40.667029, -73.813256](https://maps.apple.com/?ll=40.667029,-73.813256&z=18) |
-| schoolZone | N CONDUIT AVE @ 143RD RD | WB | Queens | 29362 | [40.666400, -73.753367](https://maps.apple.com/?ll=40.666400,-73.753367&z=18) |
-| schoolZone | CYPRESS HILLS ST @ JAMAICA AVE | SB | Brooklyn | 24851 | [40.688563, -73.875707](https://maps.apple.com/?ll=40.688563,-73.875707&z=18) |
+| schoolZone | CROSS BAY BLVD @ SHAD CREEK RD | SB | Queens | 51530 | [40.608645, -73.819186](https://maps.apple.com/?ll=40.608645,-73.819186&z=18) |
+| schoolZone | N CONDUIT AVE @ 88TH ST | WB | Queens | 43946 | [40.670780, -73.847871](https://maps.apple.com/?ll=40.670780,-73.847871&z=18) |
+| schoolZone | N CONDUIT AVE @ 127TH ST | WB | Queens | 34058 | [40.667029, -73.813256](https://maps.apple.com/?ll=40.667029,-73.813256&z=18) |
+| schoolZone | N CONDUIT AVE @ 143RD RD | WB | Queens | 32802 | [40.666400, -73.753367](https://maps.apple.com/?ll=40.666400,-73.753367&z=18) |
+| schoolZone | BRUCKNER BLVD @ WHITE PLAINS RD | EB | Bronx | 26820 | [40.825950, -73.859555](https://maps.apple.com/?ll=40.825950,-73.859555&z=18) |
 
 <!-- PHẦN VIẾT TAY: build_packs.py giữ nguyên mọi thứ bên dưới dòng này -->
 

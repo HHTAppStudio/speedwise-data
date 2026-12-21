@@ -1739,6 +1739,12 @@
   "lon": -73.851368,
   "node": "0052895"
  },
+ "BRONX|MORRISON AVE|WESTCHESTER AVE": {
+  "borough": "BRONX",
+  "lat": 40.829502,
+  "lon": -73.874609,
+  "node": "0048417"
+ },
  "BRONX|MOSHOLU AVE|TYNDALL AVE": {
   "borough": "BRONX",
   "lat": 40.905134,
@@ -1768,6 +1774,12 @@
   "lat": 40.900135,
   "lon": -73.858628,
   "node": "0054280"
+ },
+ "BRONX|NEREID AVE|FURMAN AVE": {
+  "borough": "BRONX",
+  "lat": 40.898117,
+  "lon": -73.853435,
+  "node": "0054345"
  },
  "BRONX|NEREID AVE|GRACE AVE": {
   "borough": "BRONX",
@@ -2204,6 +2216,12 @@
   "lon": -73.880329,
   "node": "0047622"
  },
+ "BRONX|STORY AVE|ROSEDALE AVE": {
+  "borough": "BRONX",
+  "lat": 40.823082,
+  "lon": -73.867207,
+  "node": "0051978"
+ },
  "BRONX|STORY AVE|TAYLOR AVE": {
   "borough": "BRONX",
   "lat": 40.823575,
@@ -2254,6 +2272,12 @@
   "lat": 40.884773,
   "lon": -73.904019,
   "node": "0049309"
+ },
+ "BRONX|TIFFANY ST|BURNETT PL": {
+  "borough": "BRONX",
+  "lat": 40.814355,
+  "lon": -73.89127,
+  "node": "0047421"
  },
  "BRONX|TIMPSON PL|AVE ST JOHN": {
   "borough": "BRONX",
@@ -3818,6 +3842,12 @@
   "lon": -73.972566,
   "node": "0016463"
  },
+ "BROOKLYN|AVE T|E 28TH ST": {
+  "borough": "BROOKLYN",
+  "lat": 40.602472,
+  "lon": -73.944243,
+  "node": "0017181"
+ },
  "BROOKLYN|AVE T|E 4TH ST": {
   "borough": "BROOKLYN",
   "lat": 40.599835,
@@ -3913,6 +3943,12 @@
   "lat": 40.590952,
   "lon": -73.966518,
   "node": "0016602"
+ },
+ "BROOKLYN|AVE X|NOSTRAND AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.593808,
+  "lon": -73.94061,
+  "node": "0024838"
  },
  "BROOKLYN|AVE Y|HARING ST": {
   "borough": "BROOKLYN",
@@ -5297,6 +5333,12 @@
   "lon": -73.931417,
   "node": "0027576x0027577"
  },
+ "BROOKLYN|FARRAGUT RD|ALBANY AVE": {
+  "borough": "BROOKLYN",
+  "lat": 40.636921,
+  "lon": -73.937512,
+  "node": "0026071"
+ },
  "BROOKLYN|FARRAGUT RD|BROOKLYN AVE": {
   "borough": "BROOKLYN",
   "lat": 40.636627,
@@ -6037,6 +6079,12 @@
   "lat": 40.627882,
   "lon": -73.932506,
   "node": "0025576"
+ },
+ "BROOKLYN|KINGS HWY|AVE N": {
+  "borough": "BROOKLYN",
+  "lat": 40.617384,
+  "lon": -73.94347,
+  "node": "0017811"
  },
  "BROOKLYN|KINGS HWY|BEVERLEY RD": {
   "borough": "BROOKLYN",
@@ -8255,6 +8303,12 @@
   "lon": -74.004652,
   "node": "0021082"
  },
+ "MANHATTAN|10TH AVE|W 46TH ST": {
+  "borough": "MANHATTAN",
+  "lat": 40.762184,
+  "lon": -73.993611,
+  "node": "0021356"
+ },
  "MANHATTAN|10TH AVE|W 54TH ST": {
   "borough": "MANHATTAN",
   "lat": 40.767188,
@@ -8374,6 +8428,12 @@
   "lat": 40.783248,
   "lon": -73.944723,
   "node": "0023799"
+ },
+ "MANHATTAN|1ST AVE|E 99TH ST": {
+  "borough": "MANHATTAN",
+  "lat": 40.785174,
+  "lon": -73.943317,
+  "node": "0023819"
  },
  "MANHATTAN|2ND AVE|E 100TH ST": {
   "borough": "MANHATTAN",
@@ -8674,6 +8734,12 @@
   "lat": 40.866336,
   "lon": -73.925004,
   "node": "0044452"
+ },
+ "MANHATTAN|BROADWAY|DONGAN PL": {
+  "borough": "MANHATTAN",
+  "lat": 40.863424,
+  "lon": -73.930026,
+  "node": "0044399"
  },
  "MANHATTAN|BROADWAY|E 8TH ST": {
   "borough": "MANHATTAN",
@@ -8983,6 +9049,12 @@
   "lat": 40.72071,
   "lon": -73.981309,
   "node": "0020960"
+ },
+ "MANHATTAN|EDGECOMBE AVE|W159TH ST": {
+  "borough": "MANHATTAN",
+  "lat": 40.833279,
+  "lon": -73.939157,
+  "node": "0043447"
  },
  "MANHATTAN|ESSEX ST|DELANCEY ST": {
   "borough": "MANHATTAN",
@@ -9869,6 +9941,12 @@
   "lon": -73.822872,
   "node": "0034653"
  },
+ "QUEENS|127TH ST|103RD AVE": {
+  "borough": "QUEENS",
+  "lat": 40.689892,
+  "lon": -73.818187,
+  "node": "0034743"
+ },
  "QUEENS|127TH ST|11TH AVE": {
   "borough": "QUEENS",
   "lat": 40.787884,
@@ -9880,6 +9958,12 @@
   "lat": 40.781692,
   "lon": -73.839605,
   "node": "0051850"
+ },
+ "QUEENS|12TH ST|36TH AVE": {
+  "borough": "QUEENS",
+  "lat": 40.760802,
+  "lon": -73.939143,
+  "node": "0041413"
  },
  "QUEENS|130TH ST|20TH AVE": {
   "borough": "QUEENS",
@@ -10574,6 +10658,12 @@
   "lon": -73.919778,
   "node": "0041741"
  },
+ "QUEENS|33RD ST|36TH AVE": {
+  "borough": "QUEENS",
+  "lat": 40.755836,
+  "lon": -73.928153,
+  "node": "0041595"
+ },
  "QUEENS|33RD ST|BROADWAY": {
   "borough": "QUEENS",
   "lat": 40.761226,
@@ -11080,6 +11170,12 @@
   "lat": 40.697309,
   "lon": -73.809825,
   "node": "0034991"
+ },
+ "QUEENS|ABERDEEN RD|HADDON ST": {
+  "borough": "QUEENS",
+  "lat": 40.725292,
+  "lon": -73.780767,
+  "node": "0058863"
  },
  "QUEENS|ALDERTON ST|ASQUITH CRESCENT": {
   "borough": "QUEENS",
@@ -12911,6 +13007,12 @@
  "QUEENS|JACKIE ROBINSON PKWY|CYPRESS HILLS": {
   "error": "'CYPRESS HILLS' NOT RECOGNIZED. THERE ARE 005 SIMILAR NAMES."
  },
+ "QUEENS|JACKSON AVE|COU RT SQ W": {
+  "error": "'COU RT SQ W' NOT RECOGNIZED. THERE ARE 010 SIMILAR NAMES."
+ },
+ "QUEENS|JACKSON AVE|COURT SQ W": {
+  "error": "COURT SQUARE WEST IS AN INVALID STREET NAME FOR THIS LOCATION"
+ },
  "QUEENS|JAMAICA AVE|102ND ST": {
   "borough": "QUEENS",
   "lat": 40.695158,
@@ -13042,6 +13144,12 @@
   "lat": 40.727213,
   "lon": -73.812635,
   "node": "0055122x0083389"
+ },
+ "QUEENS|KISSENA BLVD|BOOTH MEMORIAL AVE": {
+  "borough": "QUEENS",
+  "lat": 40.742975,
+  "lon": -73.81431,
+  "node": "0055733"
  },
  "QUEENS|KISSENA BLVD|MELBOURNE AVE": {
   "borough": "QUEENS",
@@ -13207,6 +13315,12 @@
   "lat": 40.691949,
   "lon": -73.730666,
   "node": "0040305"
+ },
+ "QUEENS|LINDEN BLVD|79TH ST": {
+  "borough": "QUEENS",
+  "lat": 40.670403,
+  "lon": -73.856289,
+  "node": "0093177"
  },
  "QUEENS|LINDEN BLVD|AMB ER ST": {
   "error": "'AMB ER ST' NOT RECOGNIZED. THERE ARE 003 SIMILAR NAMES."
@@ -15263,6 +15377,12 @@
   "lon": -74.105241,
   "node": "0008940"
  },
+ "STATEN ISLAND|BAY ST|HYLAN BLVD": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.614088,
+  "lon": -74.066133,
+  "node": "0010988"
+ },
  "STATEN ISLAND|BAY ST|ST MARYS AVE": {
   "borough": "STATEN ISLAND",
   "lat": 40.616277,
@@ -15757,6 +15877,12 @@
   "lat": 40.631981,
   "lon": -74.100658,
   "node": "0009034"
+ },
+ "STATEN ISLAND|HEBERTON AVE|ANDERSON AVE": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.634254,
+  "lon": -74.133098,
+  "node": "0007000"
  },
  "STATEN ISLAND|HENDERSON AVE|BRENTWOOD AVE": {
   "borough": "STATEN ISLAND",
@@ -16576,6 +16702,12 @@
   "lat": 40.646375,
   "lon": -74.078705,
   "node": "0011275x0093226"
+ },
+ "STATEN ISLAND|RICHMOND TERR|WESTERVELT AVE": {
+  "borough": "STATEN ISLAND",
+  "lat": 40.647574,
+  "lon": -74.087424,
+  "node": "0009642"
  },
  "STATEN ISLAND|ROCKLAND AVE|BORMAN AVE": {
   "borough": "STATEN ISLAND",
