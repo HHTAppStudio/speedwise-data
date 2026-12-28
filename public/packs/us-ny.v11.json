@@ -1,7 +1,7 @@
 {
   "region": "US-NY",
-  "version": 10,
-  "generatedAt": "2026-12-21T10:39:06Z",
+  "version": 11,
+  "generatedAt": "2026-12-28T11:35:20Z",
   "unit": "mph",
   "cameras": [
     {
@@ -33109,22 +33109,6 @@
       "active": true
     },
     {
-      "id": "us-ny-nyc-dof-derived-sz0035534eb",
-      "type": "schoolZone",
-      "lat": 40.595145,
-      "lon": -73.783614,
-      "heading": 90,
-      "postedLimit": null,
-      "roadName": "Beach Channel Dr & Beach 53rd St",
-      "source": "openData",
-      "sourceId": "nyc-dof-derived",
-      "confidence": 65,
-      "lastConfirmedAt": "2026-07-24T00:00:00Z",
-      "confirmCount": 0,
-      "denyCount": 0,
-      "active": true
-    },
-    {
       "id": "us-ny-nyc-dof-derived-sz0035563eb",
       "type": "schoolZone",
       "lat": 40.592615,
@@ -42912,22 +42896,6 @@
       "sourceId": "nyc-dof-derived",
       "confidence": 65,
       "lastConfirmedAt": "2026-11-24T00:00:00Z",
-      "confirmCount": 0,
-      "denyCount": 0,
-      "active": true
-    },
-    {
-      "id": "us-ny-nyc-dof-derived-sz0053879wb",
-      "type": "schoolZone",
-      "lat": 40.858092,
-      "lon": -73.841911,
-      "heading": 270,
-      "postedLimit": null,
-      "roadName": "Pelham Pkwy N & Woodhull Ave",
-      "source": "openData",
-      "sourceId": "nyc-dof-derived",
-      "confidence": 65,
-      "lastConfirmedAt": "2026-02-02T00:00:00Z",
       "confirmCount": 0,
       "denyCount": 0,
       "active": true

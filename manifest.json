@@ -15,25 +15,25 @@
       "updatedAt": "2026-11-23"
     },
     "BR": {
-      "version": 6,
-      "hash": "854c9ff507bd8b3226333bd4bae3d6aaa3e0ff9402fa066f4c8f5d7cd2e12048",
-      "file": "packs/br.v6.json",
+      "version": 7,
+      "hash": "34b031c825a93dfc6d5f5bcb7837328b2ff6d5c2806c605ecf8c5dc49a515474",
+      "file": "packs/br.v7.json",
       "cameraCount": 1324,
-      "updatedAt": "2026-12-14"
+      "updatedAt": "2026-12-28"
     },
     "CA": {
-      "version": 14,
-      "hash": "39d5b197b6f86f78b8d93852402649637ffe83fe956b4dc0d4922e6a8c9e2244",
-      "file": "packs/ca.v14.json",
-      "cameraCount": 817,
-      "updatedAt": "2026-12-21"
+      "version": 15,
+      "hash": "f4ca3d0b986fcd3c1766da8a24194b0184dea4292db6edc9ac889fbcd03bdd9a",
+      "file": "packs/ca.v15.json",
+      "cameraCount": 815,
+      "updatedAt": "2026-12-28"
     },
     "CO": {
-      "version": 6,
-      "hash": "4dfc3621dfb034e625a412dc4b7f6a71738ac9e8692c9f2bf7fafbe76eeadf1a",
-      "file": "packs/co.v6.json",
+      "version": 7,
+      "hash": "f8d568857bfe19198cf19618e5f85cdc2a107f2f0ab86eb295ed8fb96cfc4adb",
+      "file": "packs/co.v7.json",
       "cameraCount": 40,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-28"
     },
     "DE": {
       "version": 2,
@@ -78,11 +78,11 @@
       "updatedAt": "2026-12-21"
     },
     "SE": {
-      "version": 10,
-      "hash": "c34193084c7955a0b7daa0613c0e247c9b3d481b942950f77e2183627c5db833",
-      "file": "packs/se.v10.json",
+      "version": 11,
+      "hash": "ce70a28bd944d461a5192127179b60cf30bab382fef108ef771d2806a45de209",
+      "file": "packs/se.v11.json",
       "cameraCount": 2826,
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-28"
     },
     "SG": {
       "version": 4,
@@ -92,25 +92,25 @@
       "updatedAt": "2026-12-21"
     },
     "TW": {
-      "version": 14,
-      "hash": "e28ec534da74214d24b8608da9a0187d4a189af20608b0b5adec19b23b0fe27a",
-      "file": "packs/tw.v14.json",
+      "version": 15,
+      "hash": "c394c01ea0f764616122485e756b243442631e4bee7935eab6e527f4a62e2c94",
+      "file": "packs/tw.v15.json",
       "cameraCount": 1905,
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-28"
     },
     "US-CA": {
-      "version": 4,
-      "hash": "50fec1c5831491504bfb52aa18f67a4f3fa96bc8024614196c48fd3b8712b5ed",
-      "file": "packs/us-ca.v4.json",
+      "version": 5,
+      "hash": "89c9b82142b741c6551c439fc6cbce274f0b241d4a2707d94bf09046528aec3d",
+      "file": "packs/us-ca.v5.json",
       "cameraCount": 74,
-      "updatedAt": "2026-11-23"
+      "updatedAt": "2026-12-28"
     },
     "US-DC": {
-      "version": 15,
-      "hash": "2b369fe218485a8a83c55eca4764fe36f44db514523a0a3ce9324dc9b0b7a67d",
-      "file": "packs/us-dc.v15.json",
+      "version": 16,
+      "hash": "3a8fd6dbc97e3a59b00aa307ad747d1c46d1538c89dadd44b8cdc1ed8559519b",
+      "file": "packs/us-dc.v16.json",
       "cameraCount": 282,
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-28"
     },
     "US-DE": {
       "version": 1,
@@ -148,25 +148,25 @@
       "updatedAt": "2026-10-05"
     },
     "US-NY": {
-      "version": 10,
-      "hash": "6966de2d138cf35495525e722b7cd6d1dee97aaede6590ecf012947f61135458",
-      "file": "packs/us-ny.v10.json",
-      "cameraCount": 3042,
-      "updatedAt": "2026-12-21"
+      "version": 11,
+      "hash": "4df599a1c401ed06fe5cda98f3eb2329868b7e70c1786332cdd5a69b22c51b32",
+      "file": "packs/us-ny.v11.json",
+      "cameraCount": 3040,
+      "updatedAt": "2026-12-28"
     },
     "US-VA": {
-      "version": 15,
-      "hash": "cd0f464ece58f2bf20a02e0db61bace6157976d519755b45143754d1681a5f5e",
-      "file": "packs/us-va.v15.json",
+      "version": 16,
+      "hash": "eb51459236421d2fcd5ba2af9aae01d54752e5064ead9e8118befdf0ae4ed1a7",
+      "file": "packs/us-va.v16.json",
       "cameraCount": 35,
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-28"
     },
     "US-WA": {
-      "version": 14,
-      "hash": "b8ed3deb5b9f074dbdd5a731570fad0fc2e7e3acc9f55c959f772291c6184df3",
-      "file": "packs/us-wa.v14.json",
+      "version": 15,
+      "hash": "87425d5cdb4a130d6e2a9ef39ef67452f2355d0602a847f8a8b753d60c8434ab",
+      "file": "packs/us-wa.v15.json",
       "cameraCount": 127,
-      "updatedAt": "2026-12-21"
+      "updatedAt": "2026-12-28"
     }
   }
 }
